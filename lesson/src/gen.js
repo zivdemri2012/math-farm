@@ -9,7 +9,9 @@ const num=(l,a,u='',traps={})=>{delete traps[a];return{k:'num',l,a,u,traps}};
 const opt=(l,o,col)=>{const c=o[0],s=shuf([...new Set(o)]);return{k:'opt',l,o:s,a:s.indexOf(c),col}};
 const lines=(l,o,a)=>({k:'lines',l,o,a}),plot=(l,a)=>({k:'plot',l,a}),pair=(k,s)=>({k:'pair',l:'',kn:k,s});
 // ---------- ציורים ----------
-const svg=(w,h,b)=>`<svg class="fig" viewBox="0 0 ${w} ${h}" role="img" aria-label="${_t`שרטוט`}">${b}</svg>`;
+const svg=(w,h,b)=>`<svg class="fig" viewBox="0 0 ${w} ${h}" role="img" aria-label="${_t`שרטוט`}${figT(b)}">${b}</svg>`,
+// the letters and numbers written in a drawing, for screen readers
+figT=b=>{let l=[...b.matchAll(/<text[^>]*>([^<]*)</g)].map(m=>m[1].trim()).filter(Boolean);if(l.length>12)l=l.filter(x=>/[^\d\s.,−-]/.test(x));return l.length?`: ${l.join(", ").replace(/"/g,"&quot;")}`:""};
 const L=(a,b,c='s',x='')=>`<line class="${c}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" ${x}/>`,T=(q,s,c='')=>`<text class="${c}" x="${q[0]}" y="${q[1]+5}">${s}</text>`;
 const pol=(a,r,d)=>[a[0]+r*Math.cos(d*Math.PI/180),a[1]-r*Math.sin(d*Math.PI/180)];
 const arc=(o,r,a,b)=>{const s=pol(o,r,a),e=pol(o,r,b);return`<path class="s" style="stroke:var(--red);stroke-width:2" d="M${s}A${r} ${r} 0 0 0 ${e}"/>`};

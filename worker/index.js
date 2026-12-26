@@ -3,7 +3,8 @@ import { ready, startOrder, finish, notice } from './paypal.js';
 import * as oauth from './oauth.js';
 export { Store } from './store.js';
 
-const PAGES = new Set(['/', '/join', '/login', '/pay', '/account', '/reset', '/terms', '/privacy', '/admin']);
+const TERMS = '2026-12-27'; // change together with the date in public/terms.html
+const PAGES = new Set(['/', '/join', '/login', '/pay', '/account', '/reset', '/terms', '/privacy', '/accessibility', '/cancel', '/contact', '/admin']);
 const FILES = /^\/(?:site\.(?:css|js)|cover\.jpg|(?:img|fonts)\/[a-z0-9-]+\.(?:jpg|svg|woff2))$/;
 const LESSON = /^\/app\/(?:(?:packs|lang)\/[a-z]+\.js)?$/;
 const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
@@ -54,8 +55,8 @@ async function inside(req, env, url, path, get) {
 
   // ---- places the browser comes back to from PayPal, Google and Microsoft ----
   if (get) {
-    if (path === '/api/me') return json(me ? { name: me.name, paid: !!me.paid, rec: !!me.rec, pw: !!me.pw, idents: me.idents } : {});
-    if (path === '/api/info') return json({ price: +env.PRICE, cur: env.CURRENCY, open: ready(env), test: env.PAYPAL_ENV !== 'live', google: oauth.has(env, 'google'), microsoft: oauth.has(env, 'microsoft'), devices: max, owner: env.OWNER_NAME || '', contact: env.OWNER_CONTACT || '' });
+    if (path === '/api/me') return json(me ? { name: me.name, paid: !!me.paid, rec: !!me.rec, pw: !!me.pw, idents: me.idents, deal: me.paid ? await store.deal(me.id) : null } : {});
+    if (path === '/api/info') return json({ price: +env.PRICE, cur: env.CURRENCY, open: ready(env), test: env.PAYPAL_ENV !== 'live', google: oauth.has(env, 'google'), microsoft: oauth.has(env, 'microsoft'), devices: max, owner: env.OWNER_NAME || '', ownerId: env.OWNER_ID || '', address: env.OWNER_ADDRESS || '', contact: env.OWNER_CONTACT || '' });
     if (path === '/api/paid') {
       const o = await store.getOrder(url.searchParams.get('token') || ''); if (!o) return go('/pay?e=failed');
       const r = await finish(env, store, o), mine = me?.id === o.uid;
@@ -116,6 +117,8 @@ async function inside(req, env, url, path, get) {
     // somebody who paid and closed the tab too early is let in here, without paying twice
     if (ready(env)) for (const o of await store.openOrders(me.id)) { const r = await finish(env, store, o); if (r === 'paid') { await store.seat(me.id, devH, max); return withC({ ok: 1, go: '/account?new=1' }, [devC]); } if (r === 'pending') return json({ error: 'pending' }, 409); }
     if (b.check) return json({ ok: 1 });
+    if (!b.terms) return json({ error: 'terms' }, 400);
+    await store.accept(me.id, TERMS);
     if (b.gift) {
       if (!await store.hit('gift' + ip, 10, 36e5)) return json({ error: 'slow' }, 429);
       if (!await store.redeem(cleanCode(b.gift), me.id)) return json({ error: 'gift' }, 400);
@@ -124,6 +127,12 @@ async function inside(req, env, url, path, get) {
     if (!ready(env)) return json({ error: 'closed' }, 503);
     if (!await store.hit('pay' + ip, 20, 36e5)) return json({ error: 'slow' }, 429);
     const o = await startOrder(env, url.origin); await store.order(o.id, me.id, env.PRICE, env.CURRENCY); return json({ ok: 1, go: o.go });
+  }
+  if (path === '/api/msg') { // cancellation notices and other requests, handled in /admin
+    const s = (v, n) => String(v ?? '').trim().slice(0, n), m = { kind: s(b.kind, 10), who: s(b.who, 80), reply: s(b.reply, 120), ref: s(b.ref, 80), text: s(b.text, 1500) };
+    if (!['cancel', 'access', 'privacy', 'rights', 'other'].includes(m.kind) || !m.who || !m.reply || (m.kind === 'cancel' ? !m.ref : !m.text)) return json({ error: 'bad' }, 400);
+    if (!await store.hit('msg' + ip, 6, 36e5)) return json({ error: 'slow' }, 429);
+    const id = code(8); await store.message({ id, uid: me?.id || null, ...m }); return json({ ref: id });
   }
   if (path === '/api/recovery') { // shown once
     if (!me?.paid || !me.pw) return json({ error: 'login' }, 401);

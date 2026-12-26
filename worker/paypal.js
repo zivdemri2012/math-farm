@@ -1,6 +1,6 @@
 // PayPal Orders v2. The buyer pays on PayPal's own page; no card details ever reach this site.
 const base = env => env.PAYPAL_BASE || (env.PAYPAL_ENV === 'live' ? 'https://api-m.paypal.com' : 'https://api-m.sandbox.paypal.com');
-export const ready = env => !!(env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET) && (env.PAYPAL_ENV !== 'live' || !!(env.OWNER_NAME && env.OWNER_CONTACT));
+export const ready = env => !!(env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET) && (env.PAYPAL_ENV !== 'live' || !!(env.OWNER_NAME && env.OWNER_ID && env.OWNER_ADDRESS && env.OWNER_CONTACT));
 
 let tok = null;
 async function token(env) {

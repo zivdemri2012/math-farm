@@ -40,7 +40,7 @@ try {
   t('no sideways scroll', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   await join(p, 'סוסה7'); await p.waitForURL('**/pay'); await p.waitForFunction(() => document.querySelector('#who').textContent); await p.waitForTimeout(300); await shot(p, 'pay');
   t('lesson is closed before paying', !(await leak(A)).length, await leak(A)); t('progress is closed before paying', (await post(A, 'progress', { w: {} })).status() === 401);
-  const pay = async p => { await p.check('.chk input'); await p.click('#go'); await p.waitForURL('**/approve**'); };
+  const pay = async p => { await p.check('#f .chk input'); await p.click('#go'); await p.waitForURL('**/approve**'); };
   await pay(p); const od = orders.ORDER1.body; t('order is 100 ILS', od.purchase_units[0].amount.value === '100.00' && od.purchase_units[0].amount.currency_code === 'ILS', od);
   await p.click('#no'); await p.waitForURL('**/pay?e=cancel'); await p.waitForTimeout(300); t('cancelled payment says so', /לא חויבתם/.test(await p.textContent('#say')));
   t('returning without approval opens nothing', (await st(A, '/api/paid?token=ORDER1')).headers().location === '/pay?e=failed' && (await st(A, '/app/')).status() === 303);
@@ -80,7 +80,7 @@ try {
   const cid = Object.keys(caps).pop(); caps[cid].status = 'COMPLETED'; F.cap = 'COMPLETED'; await A.request.post(O + '/api/paypal', { data: { resource: { id: cid } } }); t('notice from PayPal opens it', (await st(H, '/app/')).status() === 200);
   await A.request.post(O + '/api/paypal', { data: { event_type: 'PAYMENT.CAPTURE.REFUNDED', resource: { id: 'X', links: [{ href: 'https://api/v2/payments/captures/' + cid }] } } }); t('fake refund notice does nothing', (await st(H, '/app/')).status() === 200);
   caps[cid].status = 'REFUNDED'; await A.request.post(O + '/api/paypal', { data: { resource: { id: 'X', links: [{ href: 'https://api/v2/payments/captures/' + cid }] } } }); t('real refund closes the account', (await st(H, '/app/')).status() === 303);
-  F.down = true; const I = await ctx(), pi = await I.newPage(); await join(pi, 'unlucky'); await pi.waitForURL('**/pay'); await pi.check('.chk input'); await pi.click('#go'); await pi.waitForSelector('#say:not([hidden])'); t('PayPal down is explained', /השתבש/.test(await pi.textContent('#say'))); F.down = false;
+  F.down = true; const I = await ctx(), pi = await I.newPage(); await join(pi, 'unlucky'); await pi.waitForURL('**/pay'); await pi.check('#f .chk input'); await pi.click('#go'); await pi.waitForSelector('#say:not([hidden])'); t('PayPal down is explained', /השתבש/.test(await pi.textContent('#say'))); F.down = false;
 
   // Google
   const goo = async (c, pg, sub, mode = '', nonce) => { const r = await st(c, '/api/oauth/google/start' + mode), u = new URL(r.headers().location), k = 'c' + Math.random(); goog[k] = { aud: 'gid', iss: 'https://accounts.google.com', exp: Date.now() / 1000 + 600, sub, nonce: nonce || u.searchParams.get('nonce') }; await pg.goto(`${O}/api/oauth/google/back?code=${k}&state=${u.searchParams.get('state')}`); return u; };
@@ -91,18 +91,25 @@ try {
   await goo(C, pc, '333', '?link=1'); t('Google can be added to a password account', pc.url().includes('e=linked'), pc.url()); await goo(C, pc, '111', '?link=1'); t('a paid Google account cannot be taken over', pc.url().includes('e=used'));
 
   await pe.goto(O + '/join'); await pe.fill('#p', 'abc12345'); await pe.locator('.pw button').first().click(); t('password can be shown', await pe.getAttribute('#p', 'type') === 'text'); await shot(pe, 'show'); await pe.locator('.pw button').first().click(); t('and hidden again', await pe.getAttribute('#p', 'type') === 'password');
+  // terms, cancellation and requests
+  t('no payment without agreeing to the terms', (await post(I, 'pay', {})).status() === 400);
+  await pl.goto(O + '/account'); await pl.waitForSelector('#deal:not([hidden])'); await shot(pl, 'deal'); t('buyer gets the details of the purchase', /100.*CAPORDER/s.test(await pl.textContent('#deal')), await pl.textContent('#deal'));
+  const say = async (p, u, k) => { await p.goto(O + u); await p.waitForTimeout(300); if (k) await p.selectOption('#mk', k); await p.fill('#mn', 'הורה'); await p.fill('#mr', '050-0000000'); await p.fill('#mu', 'parent_two'); await p.fill('#mt', '<img src=x onerror=alert(1)>'); await p.click('form .go'); await p.waitForSelector('#done:not([hidden])'); return p.textContent('#code'); };
+  const m1 = await say(pe, '/cancel'); await shot(pe, 'cancel'); const m2 = await say(pe, '/contact', 'privacy'); const l1 = (await adm('list')).msgs; t('requests reach the management page', l1.length === 2 && l1[0].id === m1 && l1[0].kind === 'cancel' && l1[1].kind === 'privacy', l1);
+  await adm('done', m2); t('a handled request leaves the list', (await adm('list')).msgs.length === 1); t('empty request is refused', (await post(E, 'msg', { kind: 'cancel' })).status() === 400);
+  const X = await ctx(), px = await X.newPage(); await join(px, 'tomhak'); await px.waitForURL('**/pay'); await adm('erase', 'tomhak'); t('an account can be erased', (await st(X, '/api/me')).ok() && !(await (await st(X, '/api/me')).json()).name);
   // gift codes and management
   t('management needs the key', (await post(E, 'admin', { key: 'nope', act: 'list' })).status() === 401); const gc = (await adm('gift')).code;
-  const M = await ctx(), pm = await M.newPage(); await join(pm, 'teacher'); await pm.waitForURL('**/pay'); await pm.click('summary'); await pm.fill('#gi', gc); await pm.click('#g button'); await pm.waitForURL('**/account?new=1'); t('gift code opens an account', (await st(M, '/app/')).status() === 200);
-  await post(I, 'pay', { gift: gc }).then(async r => t('gift code works once', r.status() === 400)); await adm('block', 'teacher'); t('blocking closes the account', (await st(M, '/app/')).status() === 303);
+  const M = await ctx(), pm = await M.newPage(); await join(pm, 'teacher'); await pm.waitForURL('**/pay'); await pm.click('summary'); await pm.fill('#gi', gc); await pm.check('#g .chk input'); await pm.click('#g button'); await pm.waitForURL('**/account?new=1'); t('gift code opens an account', (await st(M, '/app/')).status() === 200);
+  await post(I, 'pay', { gift: gc, terms: 1 }).then(async r => t('gift code works once', r.status() === 400)); await adm('block', 'teacher'); t('blocking closes the account', (await st(M, '/app/')).status() === 303);
   await adm('devices', 'סוסה7'); await login(pd, 'סוסה7', 'new-sod-22'); await pd.waitForURL('**/app/'); t('devices can be reset', true);
   const pa = await (await ctx({ viewport: { width: 1200, height: 800 } })).newPage(); await pa.goto(O + '/admin'); await pa.fill('#k', ADMIN); await pa.click('#in .go'); await pa.waitForSelector('#us tr'); await shot(pa, 'admin'); t('management page lists accounts', (await pa.textContent('#us')).includes('סוסה7'));
-  for (const vw of [360, 768, 1280]) for (const x of ['/', '/join', '/login', '/reset', '/terms', '/privacy']) { await pa.setViewportSize({ width: vw, height: 800 }); await pa.goto(O + x); if (!await pa.evaluate(() => document.documentElement.scrollWidth <= innerWidth)) t(`fits ${x} ${vw}`, false); }
+  for (const vw of [360, 768, 1280]) for (const x of ['/', '/join', '/login', '/reset', '/terms', '/privacy', '/accessibility', '/cancel', '/contact']) { await pa.setViewportSize({ width: vw, height: 800 }); await pa.goto(O + x); if (!await pa.evaluate(() => document.documentElement.scrollWidth <= innerWidth)) t(`fits ${x} ${vw}`, false); }
   if (SHOTS) { await pa.goto(O + '/'); await pa.waitForTimeout(400); await pa.screenshot({ path: SHOTS + '/home-wide.png', fullPage: true }); }
   // moving from pretend money to real payments
-  const gc2 = (await adm('gift')).code; await post(I, 'pay', { gift: gc2 }); await stop(); V.PAYPAL_ENV = 'live'; await start();
+  const gc2 = (await adm('gift')).code; await post(I, 'pay', { gift: gc2, terms: 1 }); await stop(); V.PAYPAL_ENV = 'live'; await start();
   t('accounts opened with pretend money close when real payments start', (await st(G, '/app/')).headers().location === '/pay'); t('gift accounts stay open', (await st(I, '/app/')).status() === 200);
-  t('no selling without the owner\'s details', !(await (await st(A, '/api/info')).json()).open && (await post(G, 'pay', {})).status() === 503);
+  t('no selling without the owner\'s details', !(await (await st(A, '/api/info')).json()).open && (await post(G, 'pay', { terms: 1 })).status() === 503);
   t('no page errors', !errs.length, errs);
 } catch (e) { bad++; console.log('STOPPED', e.message, log.slice(-1500)); }
 await br.close(); await stop(); srv.close(); fs.rmSync(tmp, { recursive: true, force: true }); console.log(`${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0);

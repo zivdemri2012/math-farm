@@ -1,9 +1,9 @@
 // The account side of the lesson: progress is kept on the server, and one device is open at a time.
 if(!window.ACCT)location.replace('/login');else{
-const T={he:['ההתקדמות נשמרת בחשבון','החשבון שלי','יציאה','החשבון נפתח במכשיר אחר','כל חשבון פתוח במכשיר אחד בכל פעם. ההתקדמות שמורה.','להמשיך כאן'],
-ar:['يُحفظ التقدّم في الحساب','حسابي','خروج','فُتح الحساب على جهاز آخر','كلّ حساب يعمل على جهاز واحد في كلّ مرّة. تقدّمكم محفوظ.','المتابعة هنا'],
-en:['Progress is saved in the account','My account','Sign out','The account was opened on another device','Each account works on one device at a time. Your progress is saved.','Continue here'],
-ru:['Прогресс сохраняется в аккаунте','Мой аккаунт','Выйти','Аккаунт открыт на другом устройстве','Аккаунт работает только на одном устройстве одновременно. Прогресс сохранён.','Продолжить здесь']};
+const T={he:['ההתקדמות נשמרת בחשבון','החשבון שלי','יציאה','החשבון נפתח במכשיר אחר','כל חשבון פתוח במכשיר אחד בכל פעם. ההתקדמות שמורה.','להמשיך כאן','נגישות','לעצור תנועה ברקע','להפעיל תנועה ברקע'],
+ar:['يُحفظ التقدّم في الحساب','حسابي','خروج','فُتح الحساب على جهاز آخر','كلّ حساب يعمل على جهاز واحد في كلّ مرّة. تقدّمكم محفوظ.','المتابعة هنا','إتاحة الوصول','إيقاف حركة الخلفية','تشغيل حركة الخلفية'],
+en:['Progress is saved in the account','My account','Sign out','The account was opened on another device','Each account works on one device at a time. Your progress is saved.','Continue here','Accessibility','Stop background motion','Start background motion'],
+ru:['Прогресс сохраняется в аккаунте','Мой аккаунт','Выйти','Аккаунт открыт на другом устройстве','Аккаунт работает только на одном устройстве одновременно. Прогресс сохранён.','Продолжить здесь','Доступность','Остановить движение фона','Включить движение фона']};
 const tx=()=>T[document.documentElement.lang]||T.he,B='farm8b:'+ACCT.id,H={'content-type':'application/json'};let wait='',tm=0,dead=0;
 const base=t=>{try{localStorage.setItem(B,t)}catch(e){}};
 // what the server has wins, unless this device holds newer work that was never sent
@@ -14,5 +14,5 @@ const out=()=>{if(dead)return;dead=1;const x=tx(),d=document.createElement('dial
 const look=async()=>{if(dead||document.hidden)return;try{const r=await fetch('/api/me');if(r.ok&&!(await r.json()).paid)out()}catch(e){}};
 setInterval(look,12e4);document.addEventListener('visibilitychange',()=>document.hidden?push(1):look());addEventListener('pagehide',()=>push(1));
 ACCT.foot=e=>{const x=tx();e.textContent=x[0]+(ACCT.user?' ':'');if(ACCT.user){const b=document.createElement('bdi');b.textContent=ACCT.user;e.append(b)}
- const a=document.createElement('a');a.href='/account';a.textContent=x[1];const o=document.createElement('a');o.href='#';o.textContent=x[2];o.onclick=async v=>{v.preventDefault();await push();dead=1;try{await fetch('/api/logout',{method:'POST',headers:H,body:'{}'})}catch(z){}location.href='/'};for(const l of[a,o]){l.style.cssText='color:inherit;padding:0 6px';e.append(' · ',l)}};
+ const a=document.createElement('a');a.href='/account';a.textContent=x[1];const n=document.createElement('a');n.href='/accessibility';n.textContent=x[6];const mv=document.createElement('button');mv.type='button';const pm=()=>{const s=localStorage.getItem('farm-still')=='1';document.documentElement.classList.toggle('still',s);mv.textContent=x[s?8:7]};mv.onclick=()=>{localStorage.setItem('farm-still',localStorage.getItem('farm-still')=='1'?'0':'1');pm()};pm();const o=document.createElement('a');o.href='#';o.textContent=x[2];o.onclick=async v=>{v.preventDefault();await push();dead=1;try{await fetch('/api/logout',{method:'POST',headers:H,body:'{}'})}catch(z){}location.href='/'};for(const l of[a,n,mv,o]){l.style.cssText='color:inherit;padding:0 6px;font:inherit;background:none;border:0;text-decoration:underline;cursor:pointer';e.append(' · ',l)}};
 }

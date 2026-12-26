@@ -16,6 +16,8 @@ export class Store extends DurableObject {
       `CREATE TABLE IF NOT EXISTS progress(uid TEXT PRIMARY KEY, data TEXT NOT NULL)`,
       `CREATE TABLE IF NOT EXISTS gifts(code TEXT PRIMARY KEY, uid TEXT, created INTEGER NOT NULL)`,
       `CREATE TABLE IF NOT EXISTS hits(k TEXT PRIMARY KEY, n INTEGER NOT NULL, until INTEGER NOT NULL)`,
+      `CREATE TABLE IF NOT EXISTS accepts(uid TEXT, version TEXT, at INTEGER, PRIMARY KEY(uid, version))`,
+      `CREATE TABLE IF NOT EXISTS msgs(id TEXT PRIMARY KEY, uid TEXT, kind TEXT, who TEXT, reply TEXT, ref TEXT, text TEXT, created INTEGER, done INTEGER)`,
       `CREATE INDEX IF NOT EXISTS s_uid ON sessions(uid)`, `CREATE INDEX IF NOT EXISTS o_uid ON orders(uid)`, `CREATE INDEX IF NOT EXISTS o_cap ON orders(capture)`,
     ]) this.sql.exec(q);
     this.via = env.PAYPAL_ENV === 'live' ? 'paypal' : 'test';
@@ -40,6 +42,9 @@ export class Store extends DurableObject {
     for (const u of this.sql.exec(`SELECT id FROM users WHERE paid=0 AND via IS NULL AND created<? AND id NOT IN (SELECT uid FROM orders WHERE state='pending')`, now - 2 * DAY).toArray()) this.drop(u.id);
     this.sql.exec('DELETE FROM sessions WHERE created<?', now - SESSION);
   }
+  accept(uid, version) { this.sql.exec('INSERT OR IGNORE INTO accepts VALUES(?,?,?)', uid, version, Date.now()); }
+  message(m) { this.sql.exec('DELETE FROM msgs WHERE created<?', Date.now() - 730 * DAY); this.sql.exec('INSERT INTO msgs VALUES(?,?,?,?,?,?,?,?,NULL)', m.id, m.uid, m.kind, m.who, m.reply, m.ref, m.text, Date.now()); }
+  deal(uid) { return this.one(`SELECT capture,price,cur,created FROM orders WHERE uid=? AND state='paid' ORDER BY created DESC LIMIT 1`, uid); }
   join({ id, name, salt, pass }) {
     this.sweep();
     if (this.one('SELECT id FROM users WHERE name=?', name)) return { error: 'taken' };
@@ -121,9 +126,12 @@ export class Store extends DurableObject {
     if (act === 'list') return {
       paid: this.one(`SELECT COUNT(*) n FROM users WHERE paid=1 AND via IN ('paypal','test')`).n, gift: this.one(`SELECT COUNT(*) n FROM users WHERE paid=1 AND via='gift'`).n, waiting: this.one('SELECT COUNT(*) n FROM users WHERE paid=0').n,
       gifts: this.sql.exec('SELECT code FROM gifts WHERE uid IS NULL ORDER BY created DESC LIMIT 50').toArray().map(x => x.code),
+      msgs: this.sql.exec('SELECT * FROM msgs WHERE done IS NULL ORDER BY created LIMIT 100').toArray(),
       users: this.sql.exec(`SELECT id,name,paid,blocked,via,created,(SELECT COUNT(*) FROM devices d WHERE d.uid=users.id) devices,(SELECT capture FROM orders o WHERE o.uid=users.id AND capture IS NOT NULL LIMIT 1) payment FROM users ORDER BY created DESC LIMIT 200`).toArray() };
     if (act === 'gift') { this.sql.exec('INSERT INTO gifts VALUES(?,NULL,?)', arg, Date.now()); return { ok: 1 }; }
+    if (act === 'done') { this.sql.exec('UPDATE msgs SET done=? WHERE id=?', Date.now(), arg); return { ok: 1 }; }
     if (!f) return { error: 'none' };
+    if (act === 'erase') { this.drop(f.id); return { ok: 1 }; }
     if (act === 'devices') this.sql.exec('DELETE FROM devices WHERE uid=?', f.id);
     if (act === 'block') { this.sql.exec('UPDATE users SET blocked=1 WHERE id=?', f.id); this.sql.exec('DELETE FROM sessions WHERE uid=?', f.id); }
     if (act === 'unblock') this.sql.exec('UPDATE users SET blocked=0 WHERE id=?', f.id);

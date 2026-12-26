@@ -165,3 +165,5 @@ header .nv,header .tl{display:flex;align-items:center;flex:none}header .tl{margi
 /* long words (Russian above all) on narrow phones and at large text sizes */
 @media(max-width:560px){header .nv button:last-child{flex:0 1 auto}header .nv button{font-size:clamp(13px,4.1vw,15px)!important;line-height:1.05;padding:0 6px}[lang=ru] .exs{grid-template-columns:repeat(auto-fit,minmax(min(100%,calc(150px*var(--z))),1fr))}}.stall :is(b,span){overflow-wrap:break-word}
 @media(max-width:560px){.tabs .btn{font-size:min(calc(15px*var(--z)),4.3vw)}#dn{min-width:min-content}.pn .btn{padding-inline:7px;gap:4px;font-size:min(calc(15px*var(--z)),4.6vw)}.pn .btn svg{width:18px;flex:none}}
+
+.still .pan,.still .glow,.still .mote{animation-play-state:paused!important}.still .mote{display:none}
