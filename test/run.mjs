@@ -49,7 +49,7 @@ try {
   const n1 = F.captures; await st(A, '/api/paid?token=ORDER2'); t('same order is not charged twice', F.captures === n1);
 
   // an update must reach people who were here before it
-  for (const u of ['/site.js?v=3', '/app/packs/horse.js']) { const r1 = await st(A, u), e = r1.headers().etag, r2 = await A.request.get(O + u, { headers: { 'if-none-match': e || 'x' } }); t('files are checked for a newer version ' + u, /no-cache/.test(r1.headers()['cache-control']) && !!e && r2.status() === 304, [r1.headers(), r2.status()]); }
+  for (const u of ['/site.js?v=4', '/app/packs/horse.js']) { const r1 = await st(A, u), e = r1.headers().etag, r2 = await A.request.get(O + u, { headers: { 'if-none-match': e || 'x' } }); t('files are checked for a newer version ' + u, /no-cache/.test(r1.headers()['cache-control']) && !!e && r2.status() === 304, [r1.headers(), r2.status()]); }
   // the lesson
   const csp = []; p.on('console', m => /Content Security|Refused/.test(m.text()) && csp.push(m.text()));
   await p.goto(O + '/app/'); await p.waitForSelector('#app *'); await p.waitForTimeout(1200); await shot(p, 'lesson');
@@ -75,6 +75,10 @@ try {
   let last; for (let i = 0; i < 12; i++) last = await post(E, 'login', { name: 'someone', key: 'A'.repeat(43) }); t('guessing is slowed down', last.status() === 429);
   t('requests from other sites are refused', (await post(C, 'logout', {}, { origin: 'https://evil.example' })).status() === 403);
 
+  // pressing the button before the page is ready
+  const Q = await ctx(), pq = await Q.newPage(), seen = []; pq.on('request', r => seen.push(r.url())); await pq.route('**/api/info', async r => { await new Promise(z => setTimeout(z, 1500)); r.continue(); });
+  await pq.goto(O + '/join', { waitUntil: 'commit' }); await pq.waitForSelector('form .go'); await pq.fill('#n', 'quick1'); await pq.fill('#p', 'sod-gadol-1'); await pq.fill('#p2', 'sod-gadol-1'); await pq.click('form .go');
+  await pq.waitForURL('**/pay'); t('an early press still signs up', true); t('password never appears in an address', !seen.some(u => u.includes('sod-gadol')), seen);
   // payments that go wrong
   const G = await ctx(), pg = await G.newPage(); await join(pg, 'parent_two'); await pg.waitForURL('**/pay'); await pay(pg); F.stay = 1; await pg.click('#yes'); F.stay = 0; await pg.goto(O + '/pay'); await pg.waitForURL('**/account?new=1'); t('closed tab: paid order is picked up later', (await st(G, '/app/')).status() === 200);
   const H = await ctx(), ph = await H.newPage(); await join(ph, 'cheap'); await ph.waitForURL('**/pay'); await pay(ph); F.amount = { value: '1.00', currency_code: 'ILS' }; await ph.click('#yes'); await ph.waitForURL('**/pay?e=failed'); F.amount = null; t('wrong amount opens nothing', (await st(H, '/app/')).status() === 303);
