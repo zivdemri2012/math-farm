@@ -6,9 +6,15 @@ const LEN={cow:[1.06,.88],crown:[.72,.98,1],tiara:[.74,.97,1],top:[.96,.9],bee:[
 det:[1.16,.84],avi:[1.42,.60],pol:[1.08,.80],grn:[1.12,.86],fir:[1.02,.84],she:[1.34,.78],cat:[1,.86],
 mus:[1.36,.84],wiz:[1.04,.88],tur:[.98,.93,1],eme:[1.02,.92,1],gli:[1.22,.82],par:[.72,.95],
 str:[1.42,.72],sun:[1.4,.80],som:[1.95,.86],pit:[1.28,.82],dai:[1.02,.42,1],mix:[1.02,.42,1],
-bwb:[1.04,.74],ear:[1.22,.60],otb:[1.14,.74],tri:[.94,.76],pht:[.98,.84,1],nig:[1.24,.80]};
+bwb:[1.04,.74],ear:[1.22,.60],otb:[1.14,.74],tri:[.94,.76],pht:[.98,.84,1],nig:[1.24,.80],
+mag:[1.12,.87,1],boa:[1.22,.80,1],cbn:[.92,.92,1],ber:[1.12,.86,1],gar:[1.36,.76,1],wre:[1.06,.50,1],
+rch:[1.02,.88],chf:[1.0,.94,1],aco:[1.0,.90,1],prp:[1.0,.90,1],bsb:[1.06,.86,1],lau:[1.02,.55,1],
+bam:[1.52,.80],jad:[.80,.94,1],bkt:[1.18,.80,1],hdp:[1.42,.22,1],fez:[.74,.95,1],pom:[.94,.93,1],
+pir:[1.22,.84],cpt:[1.06,.86],pin:[.80,.95],hib:[1.06,.50],rob:[1.26,.86],lif:[1.42,.76],
+rai:[1.26,.80],sai:[1.0,.88],shw:[1.04,.90],umb:[1.34,.95],swn:[.80,.94],lot:[1.0,.90]};
 // ready made fabric tiles: size on the canvas, colour of the trim
-const TS={he:[210,'#ffd24a'],ra:[260,'#1f3f7a'],sa:[150,'#1b2f5c'],tw:[190,'#3c2616'],br:[120],bs:[130],lb:[110],lr:[110],lg:[110],st:[230,'#f0c04a'],le:[190,'#1d120a'],hr:[190,'#fff'],mu:[200,'#f0c04a'],pi:[170,'#fff'],da:[220,'#2f6b2a'],ha:[250,'#ff8a3a'],de:[230,'#e39a35'],gi:[120],no:[190,'#fff'],pj:[210,'#fff'],ps:[230,'#ff9cc0'],pa:[230,'#e8658e'],cp:[120],sn:[150]};
+const TS={he:[210,'#ffd24a'],ra:[260,'#1f3f7a'],sa:[150,'#1b2f5c'],tw:[190,'#3c2616'],br:[120],bs:[130],lb:[110],lr:[110],lg:[110],st:[230,'#f0c04a'],le:[190,'#1d120a'],hr:[190,'#fff'],mu:[200,'#f0c04a'],pi:[170,'#fff'],da:[220,'#2f6b2a'],ha:[250,'#ff8a3a'],de:[230,'#e39a35'],gi:[120],no:[190,'#fff'],pj:[210,'#fff'],ps:[230,'#ff9cc0'],pa:[230,'#e8658e'],cp:[120],sn:[150],
+ca:[230,'#f07f22'],fl:[230,'#ef6fa4'],ve:[190,'#e8bd55'],gk:[190,'#f6f1e0'],gp:[110],lo:[110],rc:[190,'#f3c63a'],cs:[200,'#f6c63c'],au:[210,'#8a3b1c'],ws:[170,'#fff'],ch:[130],wv:[230,'#f0c258'],sl:[230,'#c4405e'],kf:[210,'#e8bd55'],bb:[220,'#3f8a3c'],cl:[150],su:[130],pr:[170,'#17161b'],tl:[230,'#8ccf4a'],fe:[210,'#f2a71b'],nv:[200,'#e8bd55'],sk:[130],rb:[150],rd:[210,'#f7c325'],sm:[170,'#1f56a8'],lv:[230,'#eef1f0'],sw:[210,'#fff'],ss:[130]};
 const im={},pic=(k,an=AN)=>im[an+k]||(im[an+k]=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=PACKS[an].D[k]}));
 const mk=(w=DW,h=DH)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
 // a smooth closed outline through the middles of the sides

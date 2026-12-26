@@ -49,7 +49,7 @@ try {
   const n1 = F.captures; await st(A, '/api/paid?token=ORDER2'); t('same order is not charged twice', F.captures === n1);
 
   // an update must reach people who were here before it
-  for (const u of ['/site.js?v=4', '/app/packs/horse.js']) { const r1 = await st(A, u), e = r1.headers().etag, r2 = await A.request.get(O + u, { headers: { 'if-none-match': e || 'x' } }); t('files are checked for a newer version ' + u, /no-cache/.test(r1.headers()['cache-control']) && !!e && r2.status() === 304, [r1.headers(), r2.status()]); }
+  for (const u of ['/site.js?v=5', '/app/packs/horse.js']) { const r1 = await st(A, u), e = r1.headers().etag, r2 = await A.request.get(O + u, { headers: { 'if-none-match': e || 'x' } }); t('files are checked for a newer version ' + u, /no-cache/.test(r1.headers()['cache-control']) && !!e && r2.status() === 304, [r1.headers(), r2.status()]); }
   // the lesson
   const csp = []; p.on('console', m => /Content Security|Refused/.test(m.text()) && csp.push(m.text()));
   await p.goto(O + '/app/'); await p.waitForSelector('#app *'); await p.waitForTimeout(1200); await shot(p, 'lesson');
@@ -60,7 +60,7 @@ try {
   const prog = { w: { horse: { u: {}, car: 41, own: {}, wear: {}, cake: 0, ck: {}, fed: {}, sel: 0 } }, an: 'horse', nm: '</script><b>', t: Date.now() + 1e4 };
   t('progress is saved', (await post(A, 'progress', prog)).ok()); t('wrong progress is refused', (await post(A, 'progress', [1])).status() === 400);
   const B = await ctx(), pb = await B.newPage(); await login(pb, 'סוסה7'); await pb.waitForURL('**/app/'); await pb.waitForTimeout(1200);
-  t('progress follows the account', (await pb.evaluate(() => ACCT.st.w.horse.car)) === 41); t('a name cannot break the page', !(await (await st(B, '/app/me.js')).text()).includes('</script>'));
+  t('progress follows the account', (await pb.waitForFunction(() => JSON.parse(localStorage.getItem('farm8:' + ACCT.id) || '{}').car)).toString() === '41'); t('a name cannot break the page', !(await (await st(B, '/app/me.js')).text()).includes('</script>'));
   t('first device is signed out', (await st(A, '/app/')).headers().location === '/login' && (await st(A, '/app/packs/horse.js')).status() === 401);
   await p.evaluate(() => document.dispatchEvent(new Event('visibilitychange'))); await p.waitForSelector('#lgd'); await shot(p, 'other-device'); t('first device is told why', /מכשיר אחר/.test(await p.textContent('#lgd')));
   const C = await ctx(), pc = await C.newPage(); await login(pc, 'סוסה7'); await pc.waitForURL('**/app/'); const D = await ctx(), pd = await D.newPage(); await login(pd, 'סוסה7'); await pd.waitForTimeout(2500); await shot(pd, 'fourth');

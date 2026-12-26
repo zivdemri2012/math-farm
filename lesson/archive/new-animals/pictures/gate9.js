@@ -1,0 +1,5 @@
+// dressed portraits for the entrance of the lesson and for the site
+const t=require('./t9.js'),fs=require('fs');(async()=>{const o=await t.open(),p=o.p,R='/home/user/math-farm-site/';
+const L={rabbit:[0,{hat:'mag',neck:'nbp',coat:'cca'}],hamster:[4,{hat:'rch',neck:'nme',coat:'crc'}],panda:[1,{hat:'jad',eye:'avg',neck:'nja',coat:'cwv'}],parrot:[0,{hat:'pir',neck:'nhi',coat:'cpr'}],duck:[0,{hat:'rai',neck:'nss',coat:'crd'}]};
+for(const a in L){await p.click(`[data-a=${a}]`);await p.waitForSelector('.barn');const u=await p.evaluate(async l=>{const c=await scene(...l),k=document.createElement('canvas');k.width=760;k.height=507;const x=k.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(c,0,0,760,507);return k.toDataURL('image/jpeg',.8)},L[a]).catch(e=>console.log(e.message));const b=Buffer.from(u.split(',')[1],'base64');for(const q of['lesson/gate/','public/img/'])fs.writeFileSync(R+q+a+'.jpg',b);await p.click('#an-b');await p.waitForSelector('.an')}
+console.log(o.err);await o.close()})()

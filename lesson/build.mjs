@@ -6,9 +6,10 @@ const face = (fam, pk, s, w) => `@font-face{font-family:"${fam}";font-weight:${w
 const both = s => face('Rubik', 'rubik', s, 400) + face('Rubik', 'rubik', s, 700), C = o => JSON.stringify(o).replaceAll('</', '<\\/'), J = f => 'data:image/jpeg;base64,' + b64(f);
 const fonts = ['hebrew', 'latin'].map(s => both(s) + face('Suez One', 'suez-one', s, 400)).join('');
 const lfont = { en: '', ar: both('arabic') + face('Lalezar', 'lalezar', 'arabic', 400), ru: both('cyrillic') + face('Yeseva One', 'yeseva-one', 'cyrillic', 400) };
-const icon = { carrot: 'carrot', bone: 'bone', yarn: 'yarn', apple: 'red-apple', clover: 'four-leaf-clover', ros: 'rosette', note: 'musical-note', heart: 'red-heart', f_horse: 'horse-face', f_dog: 'dog-face', f_cat: 'cat-face', f_cow: 'cow-face', f_sheep: 'ewe' };
+const icon = { carrot: 'carrot', bone: 'bone', yarn: 'yarn', apple: 'red-apple', clover: 'four-leaf-clover', ros: 'rosette', note: 'musical-note', heart: 'red-heart', f_horse: 'horse-face', f_dog: 'dog-face', f_cat: 'cat-face', f_cow: 'cow-face', f_sheep: 'ewe',
+  lettuce: 'leafy-green', seed: 'own-seed', bamboo: 'own-bamboo', mango: 'mango', corn: 'ear-of-corn', feather: 'feather', drop: 'droplet', f_rabbit: 'rabbit-face', f_hamster: 'hamster', f_panda: 'panda', f_parrot: 'parrot', f_duck: 'duck' };
 const parts = { FONTS: fonts, CSS: r('src/style.css'), GATEBG: J('gate/bg.jpg'), PRINT: '1', ACCT: r('src/acct.js'),
-  GATE: C(Object.fromEntries(['horse', 'dog', 'cat', 'cow', 'sheep'].map(a => [a, J(`gate/${a}.jpg`)]))), ART: C(Object.fromEntries(Object.entries(icon).map(([k, v]) => [k, r(`icons/noto-${v}.svg`)]))),
+  GATE: C(Object.fromEntries(['horse', 'dog', 'cat', 'cow', 'sheep', 'rabbit', 'hamster', 'panda', 'parrot', 'duck'].map(a => [a, J(`gate/${a}.jpg`)]))), ART: C(Object.fromEntries(Object.entries(icon).map(([k, v]) => [k, r(`icons/${v.startsWith('own-') ? v : 'noto-' + v}.svg`)]))),
   CRED: C(JSON.parse(r('credits.json'))), JS: ['i18n', 'gen', 'units', 'anchors', 'animals', 'dress', 'app'].map(f => r(`src/${f}.js`)).join('\n') };
 let h = r('src/shell.html');
 for (const k in parts) { if (h.split(`__${k}__`).length !== 2) throw new Error('placeholder ' + k); h = h.replace(`__${k}__`, () => parts[k]); }

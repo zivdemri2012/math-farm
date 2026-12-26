@@ -1,0 +1,24 @@
+// puts the five new animals into the lesson sources (runs once)
+import fs from 'node:fs';import {createRequire} from 'node:module';import * as W from './words9.mjs';const require=createRequire(import.meta.url);
+const S=new URL('.',import.meta.url).pathname,R='/home/user/math-farm-site/lesson/',rd=f=>fs.readFileSync(R+f,'utf8'),wr=(f,s)=>fs.writeFileSync(R+f,s),q=s=>"'"+s.replace(/'/g,"\\'")+"'";
+const rep=(s,a,b)=>{if(s.split(a).length!==2)throw new Error('once: '+a.slice(0,80));return s.replace(a,()=>b)},I=require('./items9.js'),L=require('./len9.js');
+let s=rd('src/i18n.js');if(s.includes('rabbit'))throw new Error('already done');
+s=rep(s,"'cow','sheep'];","'cow','sheep',"+W.ORDER.map(q).join(',')+'];');s=rep(s,"'ויקינג','רוזי']};","'ויקינג','רוזי'],\n"+W.ORDER.map(a=>`${a}:[${W.NAMES[a].he.map(x=>x.includes("'")?`"${x}"`:q(x))}]`).join(',')+'};');
+const obj=o=>'{'+Object.entries(o).map(([k,v])=>k+':'+(typeof v=='number'?v:v.includes("'")?`"${v}"`:q(v))).join(',')+'}';
+s=rep(s,"n2:'חלק כמו צמר!'}};","n2:'חלק כמו צמר!'},\n"+W.ORDER.map(a=>a+':'+obj(W.WORDS[a].he)).join(',\n')+'};');wr('src/i18n.js',s);
+s=rd('src/animals.js');s=rep(s,'the five worlds','the ten worlds');s=rep(s,"sheep:'clover'};","sheep:'clover',rabbit:'lettuce',hamster:'seed',panda:'bamboo',parrot:'mango',duck:'corn'};");
+s=rep(s,"_t`טלה ורדרד`]})[a]();","_t`טלה ורדרד`],\n"+W.ORDER.map(a=>`${a}:()=>[${W.ALT[a].map(x=>'_t`'+x.split('|')[0]+'`').join(',')}]`).join(',\n')+'})[a]();');
+const it=a=>{const by={hat:[],eye:[],neck:[],coat:[]};for(const k in I[a]){const[t,n,...r]=I[a][k];by[t].push(`${k}:['${t}',_t\`${n.replace(/׳/g,"'")}\`${r.length?','+JSON.stringify(r).slice(1,-1).replace(/"/g,"'"):''}]`)}return`${a}:()=>({${Object.values(by).map(x=>x.join(',')).join(',\n ')}})`};
+s=rep(s,"cpa:['coat',_t`שמיכת טלאים`,'pa']})})[a]();","cpa:['coat',_t`שמיכת טלאים`,'pa']}),\n"+W.ORDER.map(it).join(',\n')+'})[a]();');
+s=rep(s,"coat:'cpj'}]};","coat:'cpj'}],\n rabbit:[0,{hat:'mag',neck:'nbp',coat:'cca'}],hamster:[0,{hat:'rch',eye:'spo',neck:'nme',coat:'crc'}],panda:[0,{hat:'bam',neck:'nja',coat:'cwv'}],parrot:[0,{hat:'pir',neck:'nhi',coat:'cpr'}],duck:[0,{hat:'rai',neck:'nss',coat:'crd'}]};");
+s=rep(s,'sheep:[0,6]};','sheep:[0,6],rabbit:[2,3],hamster:[4,1],panda:[0,4],parrot:[3,3],duck:[5,6]};');wr('src/animals.js',s);
+s=rd('src/anchors.js');s=s.replace(/\}\]\};\s*$/,()=>'}],\n'+fs.readFileSync(S+'anchors9.txt','utf8').trim().replace(/,$/,'')+'};\n');if(!s.includes('rabbit:['))throw 1;wr('src/anchors.js',s);
+s=rd('src/dress.js');s=rep(s,'nig:[1.24,.80]};','nig:[1.24,.80],\n'+L.LEN+'};');s=rep(s,'sn:[150]};','sn:[150],\n'+L.TS+'};');wr('src/dress.js',s);
+const lines=W.TR.split('\n').map(x=>x.split('|'));for(const a of W.ORDER)lines.push(...W.ALT[a].map(x=>x.split('|')));for(const l of lines)if(l.length!=4||l.some(x=>!x))throw new Error('line '+l);
+for(const[i,l]of[[1,'en'],[2,'ar'],[3,'ru']]){const f=`src/lang/${l}.json`,o=rd(f),d=JSON.parse(o);for(const x of lines)if(!(x[0]in d.d))d.d[x[0]]=x[i];for(const a of W.ORDER){d.w[a]=W.WORDS[a][l];d.n[a]=W.NAMES[a][l]}wr(f,JSON.stringify(d,null,o.includes('\n ')?1:0)+(o.endsWith('\n')?'\n':''))}
+const cr=JSON.parse(rd('archive/new-animals/pictures/photo-credits.json')),ids={rabbit:'16af be97 6dbc 1783 1b75 3bea db29',hamster:'406d 496d 3a1f 3519 3bd3 52db 14cf',panda:'da0f 7fb7 6981 8804 00ae 61fa 3ede',parrot:'0a8a a34a 867f 2ce1 9dd5 db92 4d7e',duck:'695a 16e2 3e90 5e0a ea78 76bf 7f69'},sc={rabbit:['33c1','6349','01c9'],hamster:['b2af','0eb9','b2af'],panda:['28fb','46d8','4774'],parrot:['6f7b','4c21','275a'],duck:['079c','829d','7747']};
+const meta={...JSON.parse(fs.readFileSync(S+'meta.json','utf8')),...cr},find=(a,i)=>{const k=Object.keys(meta).filter(k=>k.startsWith(i)||k.startsWith(a+'_'+i));if(!k.length)throw new Error('credit '+a+i);return meta[k[0]]};
+const C=JSON.parse(rd('credits.json'));for(const a in ids)C[a]=[...ids[a].split(' ').map((i,k)=>['h'+k,i]),...sc[a].map((i,k)=>[['bg','race','strip'][k],i])].map(([k,i])=>{const m=find(a,i);if(!/by\/2/.test(m.lic||'by/2')&&!/2\.0/.test(m.lic))console.log('LICENCE?',a,i,m.lic);return[k,m.t||'Photo',m.url,m.au]});wr('credits.json',JSON.stringify(C)+(rd('credits.json').endsWith('\n')?'\n':''));
+for(const[f,t]of[['leafy-green','leafy-green'],['mango','mango'],['ear-of-corn','ear-of-corn'],['rabbit-face','rabbit-face'],['hamster','hamster'],['panda','panda'],['parrot','parrot'],['duck','duck'],['feather','feather'],['droplet','droplet']])fs.copyFileSync(S+`ic/noto-${f}.svg`,R+`icons/noto-${t}.svg`);for(const f of['bamboo','seed'])fs.copyFileSync(S+`ic/own-${f}.svg`,R+`icons/own-${f}.svg`);
+for(const a of W.ORDER)wr(`../public/app/packs/${a}.js`,`PACK("${a}",${JSON.stringify(JSON.parse(fs.readFileSync(S+`pk/${a}.json`,'utf8')))})`);
+console.log('ok',lines.length);
