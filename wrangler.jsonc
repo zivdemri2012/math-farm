@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "math-farm",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  // every request goes through the worker, so nothing in public/app is ever served without a paid account
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "Store" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],
+  "observability": { "enabled": true },
+  // values typed in the Cloudflare dashboard survive every new version
+  "keep_vars": true,
+  "vars": { "PRICE": "100.00", "CURRENCY": "ILS", "MAX_DEVICES": "3" }
+  // typed in the dashboard and never written here:
+  //   PAYPAL_ENV ("live" = real payments, anything else = pretend money), OWNER_NAME, OWNER_CONTACT
+  //   secrets: PAYPAL_CLIENT_ID, PAYPAL_SECRET, ADMIN_KEY, GOOGLE_CLIENT_ID, GOOGLE_SECRET, MICROSOFT_CLIENT_ID, MICROSOFT_SECRET
+}
