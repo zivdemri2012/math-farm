@@ -6,11 +6,10 @@
     "build": "node lesson/build.mjs",
     "dev": "wrangler dev",
     "test": "node test/run.mjs",
-    "test:access": "node test/accessibility.cjs",
+    "test:access": "npm i --no-save --no-audit --no-fund axe-core@4.14.1 && node test/accessibility.cjs",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "axe-core": "^4.14.1",
     "wrangler": "4.177.0"
   }
 }
