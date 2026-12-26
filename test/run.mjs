@@ -90,12 +90,13 @@ try {
   await goo(E, pe, '222', '', 'forged'); t('forged Google answer is refused', pe.url().includes('e=oauth')); await pe.goto(O + '/api/oauth/google/back?code=x&state=y'); t('foreign state is refused', pe.url().includes('e=oauth'));
   await goo(C, pc, '333', '?link=1'); t('Google can be added to a password account', pc.url().includes('e=linked'), pc.url()); await goo(C, pc, '111', '?link=1'); t('a paid Google account cannot be taken over', pc.url().includes('e=used'));
 
+  await pe.goto(O + '/join'); await pe.fill('#p', 'abc12345'); await pe.locator('.pw button').first().click(); t('password can be shown', await pe.getAttribute('#p', 'type') === 'text'); await shot(pe, 'show'); await pe.locator('.pw button').first().click(); t('and hidden again', await pe.getAttribute('#p', 'type') === 'password');
   // gift codes and management
   t('management needs the key', (await post(E, 'admin', { key: 'nope', act: 'list' })).status() === 401); const gc = (await adm('gift')).code;
   const M = await ctx(), pm = await M.newPage(); await join(pm, 'teacher'); await pm.waitForURL('**/pay'); await pm.click('summary'); await pm.fill('#gi', gc); await pm.click('#g button'); await pm.waitForURL('**/account?new=1'); t('gift code opens an account', (await st(M, '/app/')).status() === 200);
   await post(I, 'pay', { gift: gc }).then(async r => t('gift code works once', r.status() === 400)); await adm('block', 'teacher'); t('blocking closes the account', (await st(M, '/app/')).status() === 303);
   await adm('devices', 'סוסה7'); await login(pd, 'סוסה7', 'new-sod-22'); await pd.waitForURL('**/app/'); t('devices can be reset', true);
-  const pa = await (await ctx({ viewport: { width: 1200, height: 800 } })).newPage(); await pa.goto(O + '/admin'); await pa.fill('#k', ADMIN); await pa.click('#in button'); await pa.waitForSelector('#us tr'); await shot(pa, 'admin'); t('management page lists accounts', (await pa.textContent('#us')).includes('סוסה7'));
+  const pa = await (await ctx({ viewport: { width: 1200, height: 800 } })).newPage(); await pa.goto(O + '/admin'); await pa.fill('#k', ADMIN); await pa.click('#in .go'); await pa.waitForSelector('#us tr'); await shot(pa, 'admin'); t('management page lists accounts', (await pa.textContent('#us')).includes('סוסה7'));
   for (const vw of [360, 768, 1280]) for (const x of ['/', '/join', '/login', '/reset', '/terms', '/privacy']) { await pa.setViewportSize({ width: vw, height: 800 }); await pa.goto(O + x); if (!await pa.evaluate(() => document.documentElement.scrollWidth <= innerWidth)) t(`fits ${x} ${vw}`, false); }
   if (SHOTS) { await pa.goto(O + '/'); await pa.waitForTimeout(400); await pa.screenshot({ path: SHOTS + '/home-wide.png', fullPage: true }); }
   // moving from pretend money to real payments
