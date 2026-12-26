@@ -1,0 +1,115 @@
+480¦Number line¦مستقيم الأعداد¦Числовая прямая
+481¦Where the negatives live, and what is in the middle¦أين تسكن الأعداد السالبة، وما في الوسط¦Где живут отрицательные и что посередине
+482¦Negatives to the left of 0, positives to the right¦على يسار 0 السالبة، وعلى يمينه الموجبة¦Слева от 0 отрицательные, справа положительные
+483¦The farther right we go, the larger the number.¦كلّما سرنا إلى اليمين كبر العدد.¦Чем правее, тем число больше.
+484¦So {0}: the number {1} is farther right. A debt of 2 shekels is better than a debt of 7.¦لذلك {0}: العدد {1} يقع أبعد إلى اليمين. دَين بمقدار 2 شيكل أفضل من دَين بمقدار 7.¦Поэтому {0}: число {1} находится правее. Долг в 2 шекеля лучше, чем долг в 7.
+485¦Middle = the sum of the ends divided by 2¦الوسط = مجموع الطرفين مقسومًا على 2¦Середина = сумма концов, делённая на 2
+486¦The middle between {0} and {1}: {2}¦الوسط بين {0} و {1}: {2}¦Середина между {0} и {1}: {2}
+487¦The middle is equally far from both ends. It is 7 steps from {0} to 3, and also 7 from 3 to 10.¦الوسط بعيد بالمقدار نفسه عن الطرفين. من {0} حتى 3 توجد 7 خطوات، وكذلك من 3 حتى 10 توجد 7.¦Середина одинаково далека от обоих концов. От {0} до 3 — 7 шагов, и от 3 до 10 — тоже 7.
+488¦Opposite numbers meet at 0¦العددان المتضادّان يلتقيان عند 0¦Противоположные числа встречаются в 0
+489¦The middle between {0} and {1} is 0.¦الوسط بين {0} و {1} هو 0.¦Середина между {0} и {1} — это 0.
+490¦Both are the same distance from 0, just on different sides.¦كلاهما على البعد نفسه من 0، لكن في جهتين مختلفتين.¦Оба на одинаковом расстоянии от 0, только с разных сторон.
+491¦Distance = the larger minus the smaller¦المسافة = الكبير ناقص الصغير¦Расстояние = большее минус меньшее
+492¦The distance between {0} and 5: {1}¦المسافة بين {0} و 5: {1}¦Расстояние между {0} и 5: {1}
+493¦A distance counts steps, and there is no negative number of steps.¦المسافة تعدّ الخطوات، ولا يوجد عدد سالب من الخطوات.¦Расстояние считает шаги, а отрицательного количества шагов не бывает.
+494¦The middle between {0} and {1}¦الوسط بين {0} و {1}¦Середина между {0} и {1}
+495¦Check: it is 6 steps from {0} to {1}, and 6 from {2} to 3.¦فحص: من {0} حتى {1} توجد 6 خطوات، ومن {2} حتى 3 توجد 6.¦Проверка: от {0} до {1} — 6 шагов, и от {2} до 3 — тоже 6.
+496¦The middle must be between the two ends! If you got a number larger than both or smaller than both, there is a mistake on the way.¦يجب أن يكون الوسط بين الطرفين! إذا نتج عدد أكبر من كليهما أو أصغر من كليهما، فهناك خطأ في الطريق.¦Середина обязательно находится между концами! Если вышло число больше обоих или меньше обоих, где-то по пути ошибка.
+497¦Adding and subtracting signed numbers¦جمع وطرح الأعداد الموجّهة¦Сложение и вычитание чисел со знаком
+498¦Minus a minus, debts and steps¦ناقص الناقص، ديون وخطوات¦Минус и минус, долги и шаги
+499¦Minus a minus turns into a plus¦ناقص الناقص يتحوّل إلى زائد¦Минус и минус подряд превращаются в плюс
+500¦Taking away a debt is like getting money. If a debt of 3 is canceled, you are better off by 3.¦إلغاء دَين يشبه الحصول على مال. إذا أُلغي لكم دَين بمقدار 3، يصبح وضعكم أفضل بـ 3.¦Убрать долг — всё равно что получить деньги. Если вам простили долг в 3, ваш баланс вырос на 3.
+501¦A plus and a minus next to each other turn into a minus¦زائد وناقص متلاصقان يتحوّلان إلى ناقص¦Плюс и минус рядом превращаются в минус
+502¦Adding a debt of 3 is like paying 3.¦إضافة دَين بمقدار 3 تشبه دفع 3.¦Добавить долг в 3 — всё равно что заплатить 3.
+503¦Two negatives: add them and stay negative¦عددان سالبان: نجمعهما ونبقى في السالب¦Два отрицательных: складываем и остаёмся в минусе
+504¦Go 5 left, and then 3 more left. There are no neighboring minuses here, so nothing turns into a plus.¦نسير 5 إلى اليسار، ثمّ 3 أخرى إلى اليسار. لا يوجد هنا ناقصان متلاصقان، لذلك لا يتحوّل شيء إلى زائد.¦Идём на 5 влево и ещё на 3 влево. Здесь нет двух минусов подряд, поэтому плюса не получается.
+505¦Different signs: subtract, and the stronger one decides¦إشارتان مختلفتان: نطرح، والأقوى يقرّر¦Разные знаки: вычитаем, а решает сильный
+506¦9 is farther from 0 than 4, so the negative side wins.¦9 أبعد عن 0 من 4، لذلك تفوز الجهة السالبة.¦9 дальше от 0, чем 4, поэтому побеждает отрицательная сторона.
+507¦Without parentheses: {0}¦بدون أقواس: {0}¦Без скобок: {0}
+508¦The positives: {0}¦الأعداد الموجبة: {0}¦Положительные: {0}
+509¦The rule "minus a minus turns into a plus" works in subtraction only when the signs are next to each other, as in {0}. In {1} they are not, and the result is {2}.¦القاعدة "ناقص الناقص يتحوّل إلى زائد" تعمل في الطرح فقط عندما تكون الإشارتان متلاصقتين، مثل {0}. في التمرين {1} هما غير متلاصقتين، والنتيجة {2}.¦Правило «минус и минус дают плюс» при вычитании работает, только когда знаки стоят рядом, как в {0}. В примере {1} они не рядом, и результат {2}.
+510¦Multiplication, division and order of operations¦الضرب والقسمة وترتيب العمليات¦Умножение, деление и порядок действий
+511¦What comes first, and what is the sign¦مَن الأوّل، وما الإشارة¦Что идёт первым и какой знак
+512¦Same signs: plus. Different: minus¦إشارتان متشابهتان: زائد. مختلفتان: ناقص¦Одинаковые знаки: плюс. Разные: минус
+513¦Multiplying by a minus flips the side on the number line. One flip leads to a negative, and two flips bring us back to a positive.¦الضرب بسالب يقلب الجهة على المستقيم. انقلاب واحد يؤدّي إلى السالب، وانقلابان يعيدان إلى الموجب.¦Умножение на минус меняет сторону на прямой. Один переворот ведёт к отрицательному, два возвращают к положительному.
+514¦The order of operations¦ترتيب العمليات¦Порядок действий
+515¦1. Parentheses. 2. Multiplication and division. 3. Addition and subtraction. On the same level, work from left to right.¦1. الأقواس. 2. الضرب والقسمة. 3. الجمع والطرح. في الدرجة نفسها نعمل من اليسار إلى اليمين.¦1. Скобки. 2. Умножение и деление. 3. Сложение и вычитание. Действия одной ступени выполняем слева направо.
+516¦{0} is 2 plus three groups of 4, which makes 14. First you need to know how much is in the groups.¦{0} هو 2 وفوقها ثلاث مجموعات من 4، أي 14. يجب أن نعرف أوّلًا كم يوجد في المجموعات.¦{0} — это 2 и ещё три группы по 4, то есть 14. Сначала нужно узнать, сколько в группах.
+517¦A fraction bar works like parentheses¦خطّ الكسر يتصرّف مثل الأقواس¦Дробная черта работает как скобки
+518¦Solve the whole numerator, then the whole denominator, and only then divide.¦نحلّ كلّ البسط، ثمّ كلّ المقام، وبعدها فقط نقسم.¦Считаем весь числитель, потом весь знаменатель и только затем делим.
+519¦The bar says "everything on top divided by everything below".¦الخطّ يقول "كلّ ما في الأعلى مقسومًا على كلّ ما في الأسفل".¦Черта говорит: «всё, что сверху, разделить на всё, что снизу».
+520¦Dividing by a fraction = multiplying by its reciprocal¦القسمة على كسر = الضرب بمقلوبه¦Деление на дробь = умножение на обратную
+521¦How many halves are there in 4 apples? 8. So dividing by a half is like multiplying by 2.¦كم نصفًا يوجد في 4 تفّاحات؟ 8. لذلك القسمة على نصف مثل الضرب في 2.¦Сколько половинок в 4 яблоках? 8. Поэтому делить на половину — всё равно что умножать на 2.
+522¦Do not automatically start from the left. In {0} the answer is {1}, not {2}.¦لا نبدأ تلقائيًّا من اليسار. في {0} الجواب هو {1}، وليس {2}.¦Не начинайте автоматически слева. В {0} ответ {1}, а не {2}.
+523¦Coordinate plane¦هيئة المحاور¦Система координат
+524¦First x, then y¦أوّلًا x، ثمّ y¦Сначала x, потом y
+525¦A point is written (x, y)¦النقطة تُكتب (x, y)¦Точку записывают (x, y)
+526¦{0}: 3 left and 2 up.¦{0}: 3 إلى اليسار و 2 إلى أعلى.¦{0}: 3 влево и 2 вверх.
+527¦x before y, as in the English alphabet. {=One} first runs along the ground, and only then jumps.¦x قبل y، كما في ترتيب الأبجدية الإنجليزية. {=the} {~يركض~تركض} أوّلًا على الأرض، وبعدها فقط {~يقفز~تقفز}.¦x раньше y, как в английском алфавите. {=The} сначала бежит по земле и только потом прыгает.
+528¦Right and up are positive, left and down are negative¦اليمين والأعلى موجبان، واليسار والأسفل سالبان¦Вправо и вверх — плюс, влево и вниз — минус
+529¦The origin, where the axes meet, is {0}.¦نقطة الأصل، ملتقى المحورين، هي {0}.¦Начало координат, где встречаются оси, — это {0}.
+530¦The x-axis is an ordinary number line, and the y-axis is the same line standing up.¦المحور x هو مستقيم أعداد عادي، والمحور y هو المستقيم نفسه واقفًا.¦Ось x — обычная числовая прямая, а ось y — та же прямая, поставленная вертикально.
+531¦The numbers grow as we move away from the origin¦تكبر الأعداد كلّما ابتعدنا عن نقطة الأصل¦Чем дальше от начала координат, тем числа больше
+532¦On the y-axis: 1 is written next to the origin, and the largest number is at the top.¦على المحور y: بجانب نقطة الأصل مكتوب 1، وفي الأعلى العدد الأكبر.¦На оси y: рядом с началом координат стоит 1, а наверху — самое большое число.
+533¦The number tells how many steps we went from 0, like the floors of a building.¦العدد يخبرنا كم خطوة سرنا من 0، مثل طوابق البناية.¦Число говорит, на сколько шагов мы ушли от 0, как этажи в доме.
+534¦Length of a segment = the larger minus the smaller¦طول القطعة = الكبير ناقص الصغير¦Длина отрезка = большее минус меньшее
+535¦From {0} to {1}: {2}¦من {0} حتى {1}: {2}¦От {0} до {1}: {2}
+536¦When y is the same, the segment is horizontal, and only x determines its length.¦عندما يتساوى y تكون القطعة أفقية، و x وحده يحدّد طولها.¦Когда y одинаковый, отрезок горизонтальный, и его длину определяет только x.
+537¦Marking the point {0}¦تعيين النقطة {0}¦Отмечаем точку {0}
+538¦Start at the origin¦نبدأ من نقطة الأصل¦Начинаем с начала координат
+539¦x is 4: go 4 to the right¦x هو 4: نسير 4 إلى اليمين¦x равен 4: идём на 4 вправо
+540¦y is {0}: go 3 down and mark¦y هو {0}: ننزل 3 إلى أسفل ونعيّن¦y равен {0}: спускаемся на 3 вниз и отмечаем
+541¦Before you mark a point, check that every number on the axis sits exactly on a grid line, and that the signs of x and y are right.¦قبل التعيين، تحقّقوا من أنّ كلّ عدد على المحور يقع بالضبط على خطّ من خطوط الشبكة، وأنّ إشارة x وإشارة y صحيحتان.¦Прежде чем отмечать, проверьте, что каждое число на оси стоит точно на линии сетки, а знаки x и y верные.
+542¦Areas¦المساحات¦Площади
+543¦Rectangle, triangle and units¦مستطيل ومثلّث ووحدات¦Прямоугольник, треугольник и единицы
+544¦Area of a rectangle = length × width¦مساحة المستطيل = الطول × العرض¦Площадь прямоугольника = длина × ширина
+545¦Rows of squares: 6 rows with 8 in each.¦صفوف من المربّعات: 6 صفوف، وفي كلّ صفّ 8.¦Ряды квадратиков: 6 рядов, в каждом 8.
+546¦Area of a triangle = side × height to it ÷ 2¦مساحة المثلّث = الضلع × الارتفاع عليه ÷ 2¦Площадь треугольника = сторона × высота к ней ÷ 2
+547¦Side 10, height 5: {0} cm²¦ضلع 10، ارتفاع 5: {0} سم²¦Сторона 10, высота 5: {0} см²
+548¦Cut a rectangle along its diagonal and you get two equal triangles, so a triangle is a half.¦إذا قصصنا مستطيلًا على طول القطر نحصل على مثلّثين متساويين، لذلك المثلّث هو نصف.¦Если разрезать прямоугольник по диагонали, получатся два равных треугольника, поэтому треугольник — это половина.
+549¦The height is perpendicular to the side¦الارتفاع يعامد الضلع¦Высота перпендикулярна стороне
+550¦Look for the little square that means 90°. The side it touches is the one we multiply by.¦نبحث عن المربّع الصغير الذي يشير إلى 90°. الضلع الذي يلمسه هو الضلع الذي نضرب به.¦Ищем маленький квадратик, который означает 90°. Сторона, которой он касается, — та, на которую умножаем.
+551¦Height is measured straight, with no tilt, just as we measure the height of {=one}.¦الارتفاع نقيسه بشكل مستقيم، بدون ميل، كما نقيس ارتفاع {=one}.¦Высоту измеряют прямо, без наклона, как измеряют рост {=gen}.
+552¦Area in square units¦المساحة بوحدات مربّعة¦Площадь в квадратных единицах
+553¦cm × cm = cm². m × m = m².¦سم × سم = سم². م × م = م².¦см × см = см². м × м = м².
+554¦Area counts squares, not the length of a string.¦المساحة تعدّ المربّعات، لا طول الخيط.¦Площадь считает квадратики, а не длину верёвочки.
+555¦Triangle: side 9, height to it 4, another side 7¦مثلّث: ضلع 9، الارتفاع عليه 4، ضلع آخر 7¦Треугольник: сторона 9, высота к ней 4, ещё одна сторона 7
+556¦The side 7 is extra, because the height is not perpendicular to it¦الضلع 7 زائد، لأنّ الارتفاع لا يعامده¦Сторона 7 лишняя: высота ей не перпендикулярна
+557¦{0}, which is 18 cm²¦{0}، أي 18 سم²¦{0}, то есть 18 см²
+558¦Three questions before you finish: did I divide by 2 (in a triangle)? Did I use the right height? Did I write square units?¦ثلاثة أسئلة قبل الانتهاء: هل قسمتُ على 2 (في المثلّث)؟ هل استعملتُ الارتفاع الصحيح؟ هل كتبتُ وحدات مربّعة؟¦Три вопроса в конце: есть ли деление на 2 (в треугольнике)? Та ли высота использована? Записаны ли квадратные единицы?
+559¦Angles¦الزوايا¦Углы
+560¦180, vertical angles and bisectors¦180، المتقابلة بالرأس ومنصّف الزاوية¦180, вертикальные углы и биссектриса
+561¦The angles of a triangle: 180° in total¦مجموع زوايا المثلّث: 180°¦Сумма углов треугольника: 180°
+562¦If there are 50° and 60°, the third one is: {0}¦إذا كان لدينا 50° و 60°، فالثالثة: {0}¦Если есть 50° и 60°, то третий: {0}
+563¦Cut a triangle out of paper, tear off the three corners and put them side by side: you get a straight line, which is 180°.¦قصّوا مثلّثًا من الورق، اقطعوا الزوايا الثلاث وألصقوها معًا: ينتج خطّ مستقيم، وهو 180°.¦Вырежьте треугольник из бумаги, оторвите три уголка и приложите их друг к другу: получится прямая, то есть 180°.
+564¦Angles on a straight line: 180° together¦زاويتان متجاورتان: 180° معًا¦Смежные углы: вместе 180°
+565¦Two angles next to each other on a straight line.¦زاويتان إحداهما بجانب الأخرى على خطّ مستقيم.¦Два угла рядом на одной прямой.
+566¦A straight line is half a turn. When {=the} makes half a turn, it turns 180° and looks back.¦الخطّ المستقيم هو نصف دورة. إذا {~دار~دارت} {=the} نصف دورة، فقد {~دار~دارت} 180° {~وصار ينظر~وصارت تنظر} إلى الخلف.¦Прямая — это пол-оборота. Если {=the} сделает пол-оборота, {~он~она} повернётся на 180° и посмотрит назад.
+567¦Two straight lines cross: the angles opposite each other are equal.¦مستقيمان يتقاطعان: الزوايا المتقابلة متساوية.¦Две прямые пересекаются: углы друг напротив друга равны.
+568¦Both complete the same neighbor to 180, so they must be equal.¦كلتاهما تكمّل الجارة نفسها إلى 180، لذلك لا بدّ أن تكونا متساويتين.¦Оба дополняют одного и того же соседа до 180, поэтому обязаны быть равны.
+569¦Angle bisector and perpendicular¦منصّف الزاوية والتعامد¦Биссектриса и перпендикуляр
+570¦An angle bisector splits the angle into two equal parts. Perpendicular (⊥) = 90°.¦منصّف الزاوية يقسمها إلى جزأين متساويين. متعامد (⊥) = 90°.¦Биссектриса делит угол на две равные части. Перпендикуляр (⊥) = 90°.
+571¦A little square in the corner marks a right angle, even if 90 is not written.¦المربّع الصغير في الزاوية يشير إلى زاوية قائمة، حتى لو لم يُكتب 90.¦Маленький квадратик в углу обозначает прямой угол, даже если 90 не написано.
+572¦A right triangle has an angle of 32°. What is the third angle?¦في مثلّث قائم الزاوية توجد زاوية مقدارها 32°. ما الزاوية الثالثة؟¦В прямоугольном треугольнике есть угол 32°. Чему равен третий?
+573¦The right angle: 90°¦الزاوية القائمة: 90°¦Прямой угол: 90°
+574¦{0}, which is 58°¦{0}، أي 58°¦{0}, то есть 58°
+575¦Do not rely on how the drawing looks. Use only the given facts and the rules.¦لا نعتمد على شكل الرسم. نستعمل فقط المعطيات والنظريات.¦Не полагайтесь на то, как выглядит чертёж. Используйте только данные и теоремы.
+576¦Reasons and full solutions¦التعليل وكتابة الطريق¦Обоснование и запись решения
+577¦How to write a full solution¦كيف نكتب حلًّا كاملًا¦Как записать полное решение
+578¦Write a rule next to every angle¦نكتب نظرية بجانب كلّ زاوية¦Рядом с каждым углом пишем теорему
+579¦Claim: angle C is 70°. Reason: the angles of a triangle add up to 180°.¦ادّعاء: الزاوية C هي 70°. تعليل: مجموع زوايا المثلّث 180°.¦Утверждение: угол C равен 70°. Обоснование: сумма углов треугольника 180°.
+580¦The reason shows that you did not guess, and it earns points.¦التعليل يُظهر أنّكم لم تخمّنوا، وعليه تحصلون على علامات.¦Обоснование показывает, что ответ не угадан, и за него дают баллы.
+581¦Every calculation on its own line¦كلّ حساب في سطر منفصل¦Каждое вычисление — на отдельной строке
+582¦{0} , then {1}¦{0} ، ثمّ {1}¦{0} , затем {1}
+583¦Writing {0} is wrong, because 50 does not equal 25.¦الكتابة {0} خاطئة، لأنّ 50 لا يساوي 25.¦Запись {0} неверна, потому что 50 не равно 25.
+584¦Key words lead to the rule¦الكلمات المفتاحية تقود إلى النظرية¦Ключевые слова ведут к теореме
+585¦Triangle: 180. Straight line: 180 together. Crossing lines: vertical angles. Bisector: half. Perpendicular: 90.¦مثلّث: 180. خطّ مستقيم: متجاورتان. يتقاطعان: متقابلة بالرأس. ينصّف: نصف. يعامد: 90.¦Треугольник: 180. Прямая: смежные. Пересекаются: вертикальные. Биссектриса: половина. Перпендикулярен: 90.
+586¦Read the given facts, mark the word, and pull out the rule.¦نقرأ المعطى، نشير إلى الكلمة، ونستخرج النظرية.¦Читаем данные, отмечаем слово и вспоминаем теорему.
+587¦Check at the end¦فحص في النهاية¦Проверка в конце
+588¦Does the answer make sense? Are there units? Did I answer what was asked?¦هل الجواب منطقي؟ هل توجد وحدات؟ هل أجبتُ عمّا سُئلت؟¦Разумен ли ответ? Есть ли единицы? Это ответ именно на заданный вопрос?
+589¦Half a minute of checking catches many sign mistakes.¦فحص لمدّة نصف دقيقة يكشف الكثير من أخطاء الإشارات.¦Полминуты проверки ловят много ошибок со знаками.
+590¦A full write-up: EC and BD cross at A¦كتابة كاملة: EC و BD يتقاطعان في A¦Полная запись: EC и BD пересекаются в A
+591¦EAD = BAC, because vertical angles are equal¦EAD = BAC، لأنّ الزوايا المتقابلة بالرأس متساوية¦EAD = BAC, потому что вертикальные углы равны
+592¦AED = 90°, because it is given that EC is perpendicular to ED¦AED = 90°، لأنّه معطى أنّ EC يعامد ED¦AED = 90°, потому что дано: EC перпендикулярен ED
+593¦D = 180° minus both of them, because the angles of a triangle add up to 180°¦D = 180° ناقص كلتيهما، لأنّ مجموع زوايا المثلّث 180°¦D = 180° минус оба угла, потому что сумма углов треугольника 180°
+594¦"You can see it in the drawing" is not a reason. A reason is a given fact from the question or a rule we learned.¦"نرى ذلك في الرسم" ليس تعليلًا. التعليل هو معطى من السؤال أو نظرية تعلّمناها.¦«Видно на чертеже» — не обоснование. Обоснование — это данное из условия или изученная теорема.

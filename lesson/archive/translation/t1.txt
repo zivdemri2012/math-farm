@@ -1,0 +1,250 @@
+0¦Drawing¦رسم¦Чертёж
+1¦A minus before a negative number turns into a plus: taking away a debt is like getting money. Take a load off {=one} and it feels lighter. Here we take away a "minus", so we go up.¦ناقص قبل عدد سالب يتحوّل إلى زائد: إلغاء دَين يشبه الحصول على مال. إذا أزلنا حِملًا عن {=the} {~يصبح أخفّ~تصبح أخفّ}، وهنا نزيل "سالبًا" ولذلك نصعد.¦Минус перед отрицательным числом превращается в плюс: убрать долг — всё равно что получить деньги. Если снять груз с {=gen}, {~ему~ей} станет легче, а здесь убирают «минус», поэтому идём вверх.
+2¦A plus before a negative number turns into a minus: adding a debt is like paying.¦زائد قبل عدد سالب يتحوّل إلى ناقص: إضافة دَين تشبه الدفع.¦Плюс перед отрицательным числом превращается в минус: добавить долг — всё равно что заплатить.
+3¦First get rid of the parentheses: {0}¦نتخلّص أوّلًا من الأقواس: {0}¦Сначала избавляемся от скобок: {0}
+4¦Group: all the positives together {0}, and all the negatives together {1}¦نجمّع: كلّ الأعداد الموجبة معًا {0}، وكلّ الأعداد السالبة معًا {1}¦Группируем: все положительные вместе {0}, все отрицательные вместе {1}
+5¦You may change the order of the terms, as long as every number takes along the sign in front of it.¦يجوز تبديل ترتيب المضافات، بشرط أن يأخذ كلّ عدد معه الإشارة التي قبله.¦Слагаемые можно менять местами, если каждое число берёт с собой знак, который стоит перед ним.
+6¦{0}. Answer: {1}¦{0}. الجواب: {1}¦{0}. Ответ: {1}
+7¦The numbers cancel each other out¦العددان يلغي أحدهما الآخر¦Числа уничтожают друг друга
+8¦The signs are different, so subtract the smaller from the larger: {0}¦الإشارتان مختلفتان، لذلك نطرح الصغير من الكبير: {0}¦Знаки разные, поэтому из большего вычитаем меньшее: {0}
+9¦The same distance right and left brings us back exactly to 0.¦المسافة نفسها إلى اليمين وإلى اليسار تعيدنا بالضبط إلى 0.¦Одинаковое расстояние вправо и влево возвращает нас точно в 0.
+10¦The sign comes from the "stronger" side, the one farther from 0. Here {0}.¦الإشارة هي إشارة الطرف "الأقوى"، أي الأبعد عن 0. هنا {0}.¦Знак берём у «сильной» стороны, той, что дальше от 0. Здесь {0}.
+11¦the negatives are stronger, so the result is negative¦الأعداد السالبة أقوى، لذلك النتيجة سالبة¦отрицательные сильнее, поэтому результат отрицательный
+12¦the positives are stronger, so the result is positive¦الأعداد الموجبة أقوى، لذلك النتيجة موجبة¦положительные сильнее, поэтому результат положительный
+13¦All the numbers have the same sign, so add them and keep the sign. Answer: {0}¦لكلّ الأعداد الإشارة نفسها، لذلك نجمع ونحافظ على الإشارة. الجواب: {0}¦У всех чисел один знак, поэтому складываем и сохраняем знак. Ответ: {0}
+14¦Two moves to the left add up: go {0}#[# step|# steps] left from 0. This is not multiplication, so two minuses do not turn into a plus here.¦حركتان إلى اليسار تُجمعان: نسير {0}#[خطوة واحدة|خطوتين|# خطوات|# خطوة] إلى اليسار من 0. هذا ليس ضربًا، لذلك لا يتحوّل ناقصان هنا إلى زائد.¦Два хода влево складываются: идём на {0}#[# шаг|# шага|# шагов] влево от 0. Это не умножение, поэтому два минуса здесь не дают плюс.
+15¦All of them go right from 0.¦كلّها تسير إلى اليمين من 0.¦Все идут вправо от 0.
+16¦The number is right, but the sign is the opposite. Which is stronger, the positives or the negatives?¦العدد صحيح، لكنّ الإشارة معكوسة. من الأقوى، الأعداد الموجبة أم السالبة؟¦Число верное, но знак противоположный. Кто сильнее: положительные или отрицательные?
+17¦It looks like the sign before the parentheses got mixed up. What happens when a minus meets a minus, and when a plus meets a minus?¦يبدو أنّ الإشارة التي قبل الأقواس اختلطت. ماذا يحدث عندما يلتقي ناقص بناقص، وعندما يلتقي زائد بناقص؟¦Похоже, вы перепутали знак перед скобками. Что бывает, когда минус встречает минус, а плюс — минус?
+18¦Calculate:¦احسبوا:¦Вычислите:
+19¦Answer¦الجواب¦Ответ
+20¦Start with the parentheses: rewrite the exercise without them.¦ابدؤوا بالأقواس: اكتبوا التمرين من جديد بدون أقواس.¦Начните со скобок: перепишите пример без них.
+21¦Imagine {=one} on the number line: plus goes right, minus goes left.¦تخيّلوا {=acc} على مستقيم الأعداد: زائد يعني السير إلى اليمين، وناقص إلى اليسار.¦Представьте, что по числовой прямой идёт {=one}: плюс — вправо, минус — влево.
+22¦On the number line: start at {0}¦على مستقيم الأعداد: نبدأ من {0}¦На числовой прямой: начинаем с {0}
+23¦, move {0} {1} and reach {2}¦، نسير {0} {1} ونصل إلى {2}¦, идём на {0} {1} и приходим в {2}
+24¦left¦إلى اليسار¦влево
+25¦right¦إلى اليمين¦вправо
+26¦In which line is the mistake?¦في أيّ سطر وقع الخطأ؟¦В какой строке ошибка?
+27¦Compare every line with the one before it. Where do they stop being equal?¦قارنوا كلّ سطر بالسطر الذي قبله. أين يتوقّف التساوي؟¦Сравните каждую строку с предыдущей. Где они перестают быть равны?
+28¦Point A is exactly in the middle between {0} and {1}. Which number is A?¦تقع النقطة A بالضبط في الوسط بين {0} و {1}. أيّ عدد يلائم A؟¦Точка A находится точно посередине между {0} и {1}. Какое число соответствует A?
+29¦That is half of the distance between the ends. Now move that far from the left end.¦هذا نصف المسافة بين الطرفين. الآن يجب التقدّم بهذا المقدار من الطرف الأيسر.¦Это половина расстояния между концами. Теперь нужно пройти столько же от левого конца.
+30¦That is the sum. One more step: divide by 2.¦هذا هو المجموع. بقيت خطوة أخرى: القسمة على 2.¦Это сумма. Остался ещё один шаг: разделить на 2.
+31¦Check which side of 0 the point is on.¦تحقّقوا في أيّ جهة من 0 تقع النقطة.¦Проверьте, с какой стороны от 0 находится точка.
+32¦The middle is the same distance from both ends. You can add the ends and divide by 2.¦يقع الوسط على البعد نفسه من الطرفين. يمكن جمع الطرفين والقسمة على 2.¦Середина одинаково удалена от обоих концов. Можно сложить концы и разделить на 2.
+33¦Add the ends: {0}¦نجمع الطرفين: {0}¦Складываем концы: {0}
+34¦The middle is the "average" of the two ends, and an average starts with a sum.¦الوسط هو "معدّل" الطرفين، والمعدّل يبدأ بالجمع.¦Середина — это «среднее» двух концов, а среднее начинается с суммы.
+35¦Divide by 2: {0}. Answer: {1}¦نقسم على 2: {0}. الجواب: {1}¦Делим на 2: {0}. Ответ: {1}
+36¦Because there are two numbers. Check: it is {2}#[# step|# steps] from {0} to {1}, and also {5}#[# step|# steps] from {3} to {4}.¦لأنّ هناك عددين. فحص: من {0} حتى {1} يوجد {2}#[خطوة واحدة|خطوتان|# خطوات|# خطوة]، وكذلك من {3} حتى {4} يوجد {5}#[خطوة واحدة|خطوتان|# خطوات|# خطوة].¦Потому что чисел два. Проверка: от {0} до {1} — {2}#[# шаг|# шага|# шагов], и от {3} до {4} тоже {5}#[# шаг|# шага|# шагов].
+37¦Count steps: the distance between the ends is {0}, and half of it is {1}. Start at {2} and go {3} to the right.¦نعدّ الخطوات: المسافة بين الطرفين هي {0}، ونصفها {1}. نبدأ من {2} ونسير {3} إلى اليمين.¦Считаем шаги: расстояние между концами {0}, его половина {1}. Начинаем с {2} и идём на {3} вправо.
+38¦What number is {=the} A standing on?¦على أيّ عدد {~يقف~تقف} {=the} A؟¦На каком числе стоит {=the} A?
+39¦You counted correctly, but check the side: left of 0 the numbers are negative.¦العدّ صحيح، لكن افحصوا الجهة: على يسار 0 الأعداد سالبة.¦Вы посчитали верно, но проверьте сторону: слева от 0 числа отрицательные.
+40¦Count the steps from 0. Notice the direction.¦عدّوا الخطوات من 0. انتبهوا إلى الاتّجاه.¦Считайте шаги от 0. Обратите внимание на направление.
+41¦Count the steps from 0 to A: {0}¦نعدّ الخطوات من 0 حتى A: {0}¦Считаем шаги от 0 до A: {0}
+42¦0 is the starting point, and every mark is one step.¦0 هو نقطة البداية، وكلّ علامة هي خطوة واحدة.¦0 — это начало, а каждая отметка — один шаг.
+43¦A is to the left of 0. Answer: {0}¦تقع A على يسار 0. الجواب: {0}¦A находится слева от 0. Ответ: {0}
+44¦A is to the right of 0. Answer: {0}¦تقع A على يمين 0. الجواب: {0}¦A находится справа от 0. Ответ: {0}
+45¦Positive numbers are to the right of 0, negative numbers to the left.¦على يمين 0 تقع الأعداد الموجبة، وعلى يساره الأعداد السالبة.¦Справа от 0 — положительные числа, слева — отрицательные.
+46¦{0} {=the} is standing at {1} on the number line and walks {2} steps to the right. Where does it end up?¦{~يقف~تقف} {=the} {0} على العدد {1} على مستقيم الأعداد، {~ويسير~وتسير} {2}#[خطوة واحدة|خطوتين|# خطوات|# خطوة] إلى اليمين. إلى أين {~يصل~تصل}؟¦{=The} {0} стоит на числе {1} на числовой прямой и делает {2}#[# шаг|# шага|# шагов] вправо. На каком числе {~он~она} окажется?
+47¦{0} {=the} is standing at {1} on the number line and walks {2} steps to the left. Where does it end up?¦{~يقف~تقف} {=the} {0} على العدد {1} على مستقيم الأعداد، {~ويسير~وتسير} {2}#[خطوة واحدة|خطوتين|# خطوات|# خطوة] إلى اليسار. إلى أين {~يصل~تصل}؟¦{=The} {0} стоит на числе {1} на числовой прямой и делает {2}#[# шаг|# шага|# шагов] влево. На каком числе {~он~она} окажется?
+48¦It ends up at¦{~يصل~تصل} إلى¦{~Он~Она} окажется на числе
+49¦You went the opposite way. Right = the numbers grow.¦سرتم في الاتّجاه المعاكس. إلى اليمين = الأعداد تكبر.¦Вы пошли в обратную сторону. Вправо = числа растут.
+50¦Right means add.¦إلى اليمين يعني الجمع.¦Вправо — значит прибавить.
+51¦Left means subtract.¦إلى اليسار يعني الطرح.¦Влево — значит вычесть.
+52¦Write it as an exercise: {0}¦نكتبها كتمرين: {0}¦Записываем пример: {0}
+53¦Right we add, left we subtract.¦إلى اليمين نجمع، وإلى اليسار نطرح.¦Вправо прибавляем, влево вычитаем.
+54¦{=The} crossed 0 on the way, so the sign changed.¦{~عبر~عبرت} {=the} الـ 0 في الطريق، لذلك تغيّرت الإشارة.¦{=The} {~перешёл~перешла} через 0, поэтому знак сменился.
+55¦{=The} did not cross 0, so it stayed on the same side.¦لم {~يعبر~تعبر} {=the} الـ 0، لذلك {~بقي~بقيت} في الجهة نفسها.¦{=The} не {~перешёл~перешла} через 0, поэтому {~остался~осталась} на той же стороне.
+56¦What is the distance on the number line between {0} and {1}?¦ما المسافة على مستقيم الأعداد بين {0} و {1}؟¦Каково расстояние на числовой прямой между {0} и {1}?
+57¦Distance¦المسافة¦Расстояние
+58¦steps¦خطوات¦шагов
+59¦Check what happens around 0: if the numbers are on both sides of it, add their distances from 0.¦افحصوا ما يحدث حول 0: إذا كان العددان على جانبيه، نجمع بُعديهما عن 0.¦Посмотрите, что происходит около 0: если числа по разные стороны от него, складываем их расстояния до 0.
+60¦A distance is always positive.¦المسافة موجبة دائمًا.¦Расстояние всегда положительное.
+61¦How many steps from each number to 0?¦كم خطوة من كلّ عدد حتى 0؟¦Сколько шагов от каждого числа до 0?
+62¦Subtract the smaller from the larger: {0}¦نطرح الصغير من الكبير: {0}¦Из большего вычитаем меньшее: {0}
+63¦A distance is the larger minus the smaller, so it is never negative.¦المسافة هي الفرق بين الكبير والصغير، لذلك لا تكون سالبة أبدًا.¦Расстояние — это разность большего и меньшего, поэтому оно никогда не бывает отрицательным.
+64¦Minus a minus turns into a plus.¦ناقص الناقص يتحوّل إلى زائد.¦Минус и минус подряд превращаются в плюс.
+65¦From {0} to 0 it is {1}#[# step|# steps], and from 0 to {2} it is {3}. Together {4}.¦من {0} حتى 0 يوجد {1}#[خطوة واحدة|خطوتان|# خطوات|# خطوة]، ومن 0 حتى {2} يوجد {3}. معًا {4}.¦От {0} до 0 — {1}#[# шаг|# шага|# шагов], а от 0 до {2} — {3}. Вместе {4}.
+66¦Count steps to the right from {0} to {1}: {2}.¦نعدّ الخطوات إلى اليمين من {0} حتى {1}: {2}.¦Считаем шаги вправо от {0} до {1}: {2}.
+67¦Which sign goes in place of the square?{0}¦أيّ إشارة تلائم مكان المربّع؟{0}¦Какой знак нужно поставить вместо квадратика?{0}
+68¦Which one is farther right on the line? That one is larger.¦من يقع أبعد إلى اليمين على المستقيم؟ هو الأكبر.¦Какое число правее на прямой? Оно и больше.
+69¦{0} is farther right on the line¦{0} يقع أبعد إلى اليمين على المستقيم¦{0} находится правее на прямой
+70¦Numbers grow as we go right. Among negatives, the one closer to 0 is larger.¦كلّما سرنا إلى اليمين كبرت الأعداد. بين الأعداد السالبة، الأقرب إلى 0 هو الأكبر.¦Чем правее, тем числа больше. Среди отрицательных больше то, что ближе к 0.
+71¦So {0}¦إذًا {0}¦Значит, {0}
+72¦The open side of the sign faces the larger number.¦الجهة المفتوحة من الإشارة تتّجه إلى العدد الأكبر.¦Открытая сторона знака смотрит на большее число.
+73¦Point M is the middle between K and L. Given: {0}, {1}. What is L?¦النقطة M هي الوسط بين K و L. معطى: {0}، {1}. ما هو L؟¦Точка M — середина между K и L. Дано: {0}, {1}. Чему равно L?
+74¦How many steps from K to M? You need the same number of steps after M.¦كم خطوة من K حتى M؟ نحتاج إلى العدد نفسه من الخطوات بعد M.¦Сколько шагов от K до M? Столько же нужно сделать и после M.
+75¦That is the distance. Now walk it from M.¦هذه هي المسافة. الآن يجب السير بها من M.¦Это расстояние. Теперь нужно пройти его от M.
+76¦The distance from K to M equals the distance from M to L.¦المسافة من K إلى M تساوي المسافة من M إلى L.¦Расстояние от K до M равно расстоянию от M до L.
+77¦Distance from K to M: {0} steps¦المسافة من K إلى M: {0}#[خطوة واحدة|خطوتان|# خطوات|# خطوة]¦Расстояние от K до M: {0}#[# шаг|# шага|# шагов]
+78¦Count from the end to the middle.¦نعدّ من الطرف حتى الوسط.¦Считаем от конца до середины.
+79¦Go {0} more steps: {1}. Answer: {2}¦نتابع {0}#[خطوة أخرى|خطوتين أخريين|# خطوات أخرى|# خطوة أخرى]: {1}. الجواب: {2}¦Идём ещё на {0}#[# шаг|# шага|# шагов]: {1}. Ответ: {2}
+80¦The middle is the same distance from both ends.¦يقع الوسط على البعد نفسه من الطرفين.¦Середина одинаково удалена от обоих концов.
+81¦Someone looked for the middle between {0} and {1}. One of the lines has a mistake.¦بحث أحدهم عن الوسط بين {0} و {1}. في أحد السطور يوجد خطأ.¦Кто-то искал середину между {0} и {1}. В одной из строк ошибка.
+82¦The sum is {0}¦المجموع هو {0}¦Сумма равна {0}
+83¦The middle is {0}¦الوسط هو {0}¦Середина: {0}
+84¦The sum {0} is correct¦المجموع {0} محسوب بشكل صحيح¦Сумма {0} посчитана верно
+85¦The first two lines are fine.¦السطران الأوّلان صحيحان.¦Первые две строки верны.
+86¦In line 3 they forgot to divide by 2. The correct middle: {0}¦في السطر 3 نُسيت القسمة على 2. الوسط الصحيح: {0}¦В строке 3 забыли разделить на 2. Правильная середина: {0}
+87¦The sum of two numbers is not yet their middle. You must divide by 2.¦مجموع عددين ليس وسطهما بعد. يجب القسمة على 2.¦Сумма двух чисел — ещё не их середина. Нужно разделить на 2.
+88¦How do we write this without parentheses?{0}¦كيف نكتب التمرين بدون أقواس؟{0}¦Как записать пример без скобок?{0}
+89¦Look only at the two signs next to each other. Are they the same or different?¦انظروا فقط إلى الإشارتين المتلاصقتين. هل هما متشابهتان أم مختلفتان؟¦Посмотрите только на два соседних знака. Они одинаковые или разные?
+90¦The two neighboring signs are {0}¦الإشارتان المتلاصقتان هما {0}¦Соседние знаки: {0}
+91¦minus and minus: the same¦ناقص وناقص: متشابهتان¦минус и минус — одинаковые
+92¦plus and minus: different¦زائد وناقص: مختلفتان¦плюс и минус — разные
+93¦Neighbouring signs that are the same turn into a plus, different ones into a minus.¦إشارتان متلاصقتان متشابهتان تتحوّلان إلى زائد، ومختلفتان إلى ناقص.¦Одинаковые соседние знаки превращаются в плюс, разные — в минус.
+94¦So: {0}¦إذًا: {0}¦Значит: {0}
+95¦The first number does not change, because the rule is only about the sign before the parentheses.¦العدد الأوّل لا يتغيّر، لأنّ القاعدة تخصّ فقط الإشارة التي قبل الأقواس.¦Первое число не меняется: правило касается только знака перед скобками.
+96¦Which number is missing?{0}¦أيّ عدد ناقص؟{0}¦Какого числа не хватает?{0}
+97¦To isolate the square, use the opposite operation of addition.¦لعزل المربّع يجب إجراء العملية العكسية للجمع.¦Чтобы найти число в квадратике, выполните действие, обратное сложению.
+98¦Check the sign: put your answer into the exercise.¦افحصوا الإشارة: عوّضوا الجواب في التمرين.¦Проверьте знак: подставьте ответ в пример.
+99¦The opposite of addition is subtraction.¦العملية العكسية للجمع هي الطرح.¦Действие, обратное сложению, — вычитание.
+100¦Subtract the known number from the sum: {0}¦نطرح العدد المعلوم من المجموع: {0}¦Вычитаем известное число из суммы: {0}
+101¦Subtraction undoes addition, so only the missing number is left.¦الطرح يلغي الجمع، وهكذا يبقى العدد الناقص فقط.¦Вычитание отменяет сложение, и остаётся только неизвестное число.
+102¦Check: {0}. It is always worth checking by substitution.¦فحص: {0}. من المفيد دائمًا التعويض والفحص.¦Проверка: {0}. Всегда полезно подставить и проверить.
+103¦The sum of three numbers is {0}. One of them is {1}. Fill in two numbers so that one of them is negative.¦مجموع ثلاثة أعداد هو {0}. أحدها {1}. أكملوا عددين بحيث يكون أحدهما سالبًا.¦Сумма трёх чисел равна {0}. Одно из них — {1}. Впишите ещё два числа так, чтобы одно из них было отрицательным.
+104¦How much should the two missing numbers give together?¦كم يجب أن يعطي العددان الناقصان معًا؟¦Сколько должны дать вместе два недостающих числа?
+105¦Together the two numbers must give {0}¦يجب أن يعطي العددان معًا {0}¦Вместе два числа должны дать {0}
+106¦Because {0} is already in the sum, and only what is left up to {1} is missing.¦لأنّ {0} موجود في المجموع، وينقص فقط ما تبقّى حتى {1}.¦Потому что {0} уже есть в сумме и не хватает только остатка до {1}.
+107¦Choose a negative number, for example {0}, and complete: {1}. A possible answer: {2} and {3}¦نختار عددًا سالبًا، مثلًا {0}، ونكمل: {1}. جواب ممكن: {2} و {3}¦Выбираем отрицательное, например {0}, и дополняем: {1}. Возможный ответ: {2} и {3}
+108¦There are many correct answers! Choose any negative number, and the other one has to "make up" for it.¦توجد أجوبة صحيحة كثيرة! نختار أيّ عدد سالب، والعدد الثاني يجب أن "يعوّض" عنه.¦Правильных ответов много! Выбираем любое отрицательное число, а второе должно его «компенсировать».
+109¦In the evening the temperature {=near} was {0} degrees. During the night it dropped by {1} degrees. What was the temperature at night?¦في المساء كانت درجة الحرارة {=near} {0}#[درجة واحدة|درجتين|# درجات|# درجة]. في الليل انخفضت بـ {1}#[درجة واحدة|درجتين|# درجات|# درجة]. كم كانت درجة الحرارة في الليل؟¦Вечером температура {=near} была {0}#[# градус|# градуса|# градусов]. Ночью она опустилась на {1}#[# градус|# градуса|# градусов]. Какая температура была ночью?
+110¦Temperature¦درجة الحرارة¦Температура
+111¦The temperature dropped below 0.¦انخفضت درجة الحرارة تحت 0.¦Температура опустилась ниже 0.
+112¦Dropped means subtraction.¦انخفضت تعني الطرح.¦«Опустилась» — значит вычитание.
+113¦A drop = subtraction.¦انخفاض = طرح.¦Понижение = вычитание.
+114¦Write an exercise: {0}¦نكتب تمرينًا: {0}¦Записываем пример: {0}
+115¦"Dropped" means that we subtract.¦"انخفضت" تعني أنّنا نطرح.¦«Опустилась» — значит, вычитаем.
+116¦After {0} degrees we reach 0, and there are {1} more to go down.¦بعد {0}#[درجة واحدة|درجتين|# درجات|# درجة] نصل إلى 0، ويبقى أن ننزل {1} أخرى.¦Через {0}#[# градус|# градуса|# градусов] доходим до 0, и остаётся опуститься ещё на {1}.
+117¦You owed {0} shekels to the shop "{=shop}" and paid back {1} shekels. What is your balance now? (A debt is written as a negative number.)¦كان عليكم دَين بمبلغ {0}#[شيكل واحد|شيكلين|# شواكل|# شيكلًا] لمتجر "{=shop}"، وأعدتم {1}#[شيكلًا واحدًا|شيكلين|# شواكل|# شيكلًا]. ما الوضع الآن؟ (نكتب الدَّين كعدد سالب)¦Вы были должны магазину «{=shop}» {0}#[# шекель|# шекеля|# шекелей] и вернули {1}#[# шекель|# шекеля|# шекелей]. Каков баланс теперь? (Долг записывают отрицательным числом.)
+118¦Balance¦الوضع¦Баланс
+119¦shekels¦شيكل¦шек.
+120¦There is still a debt, so which sign fits?¦ما زال هناك دَين، فأيّ إشارة تلائم؟¦Долг ещё остался, какой же тогда нужен знак?
+121¦Paying back money makes the debt smaller.¦إعادة المال تصغّر الدَّين.¦Возврат денег уменьшает долг.
+122¦A debt of {0} is {1}.¦دَين بمقدار {0} هو {1}.¦Долг {0} — это {1}.
+123¦A debt is a negative number, and paying back is adding.¦الدَّين عدد سالب، والإعادة هي إضافة.¦Долг — отрицательное число, а возврат — прибавление.
+124¦The debt got smaller but is not gone yet, so the number is still negative.¦صغر الدَّين لكنّه لم ينتهِ بعد، لذلك ما زال العدد سالبًا.¦Долг уменьшился, но ещё не погашен, поэтому число всё ещё отрицательное.
+125¦Find the mistake in the solution:¦جدوا الخطأ في الحلّ:¦Найдите ошибку в решении:
+126¦From line 1 to line 2 only the order changed, and that is allowed¦من السطر 1 إلى السطر 2 تغيّر الترتيب فقط، وهذا مسموح¦Между строками 1 и 2 поменяли только порядок, это можно
+127¦Every number took its sign along.¦كلّ عدد أخذ معه إشارته.¦Каждое число взяло с собой свой знак.
+128¦The mistake is in line 3: {0}, not {1}¦الخطأ في السطر 3: {0}، وليس {1}¦Ошибка в строке 3: {0}, а не {1}
+129¦Two negatives add up to a larger negative: go left and then left again.¦عددان سالبان يعطيان معًا عددًا سالبًا أبعد عن 0: نسير إلى اليسار ثمّ إلى اليسار أيضًا.¦Два отрицательных складываются в ещё более далёкое от 0: идём влево и ещё раз влево.
+130¦Line 1 contains {0}¦في السطر 1 يوجد {0}¦В строке 1 есть {0}
+131¦That is minus a minus.¦هذا ناقص الناقص.¦Это минус и ещё минус подряд.
+132¦Line 2 should have {0}. The correct result: {1}¦في السطر 2 كان يجب أن يكون {0}. النتيجة الصحيحة: {1}¦В строке 2 должно быть {0}. Правильный результат: {1}
+133¦A minus before a negative number turns into a plus.¦ناقص قبل عدد سالب يتحوّل إلى زائد.¦Минус перед отрицательным числом превращается в плюс.
+134¦The number is right, but check the sign: are the signs the same or different?¦العدد صحيح، لكن افحصوا الإشارة: هل الإشارتان متشابهتان أم مختلفتان؟¦Число верное, но проверьте знак: знаки одинаковые или разные?
+135¦That is addition, but here we multiply.¦هذا جمع، لكن هنا يوجد ضرب.¦Это сложение, а здесь умножение.
+136¦First decide on the sign, then multiply.¦نقرّر الإشارة أوّلًا، ثمّ نضرب.¦Сначала определяем знак, потом умножаем.
+137¦The signs are {0}¦الإشارتان {0}¦Знаки {0}
+138¦the same, so the result is positive¦متشابهتان، لذلك النتيجة موجبة¦одинаковые, поэтому результат положительный
+139¦different, so the result is negative¦مختلفتان، لذلك النتيجة سالبة¦разные, поэтому результат отрицательный
+140¦In multiplication and division: same = plus, different = minus.¦في الضرب والقسمة: متشابهتان = زائد، مختلفتان = ناقص.¦При умножении и делении: одинаковые = плюс, разные = минус.
+141¦{0} times {1} is {2}. Answer: {3}¦{0} ضرب {1} يساوي {2}. الجواب: {3}¦{0} умножить на {1} — это {2}. Ответ: {3}
+142¦Two "flips" bring us back to the positive side.¦"انقلابان" يعيداننا إلى الجهة الموجبة.¦Два «переворота» возвращают нас на положительную сторону.
+143¦Multiplying by a negative number flips the side on the number line.¦الضرب بعدد سالب يقلب الجهة على المستقيم.¦Умножение на отрицательное число меняет сторону на прямой.
+144¦The number is right, but check the sign.¦العدد صحيح، لكن افحصوا الإشارة.¦Число верное, но проверьте знак.
+145¦The sign rule for division is the same as for multiplication.¦قاعدة الإشارات في القسمة هي نفسها في الضرب.¦Правило знаков при делении такое же, как при умножении.
+146¦{0} divided by {1} is {2}. Answer: {3}¦{0} قسمة {1} يساوي {2}. الجواب: {3}¦{0} разделить на {1} — это {2}. Ответ: {3}
+147¦Check by multiplying: {0}¦فحص بالضرب: {0}¦Проверка умножением: {0}
+148¦You worked from left to right. Multiplication comes before addition and subtraction!¦حسبتم من اليسار إلى اليمين. الضرب قبل الجمع والطرح!¦Вы считали слева направо. Умножение идёт раньше сложения и вычитания!
+149¦Check the sign in the last step.¦افحصوا الإشارة في الخطوة الأخيرة.¦Проверьте знак в последнем шаге.
+150¦Circle the multiplication. It comes first.¦ضعوا دائرة حول الضرب. هو الأوّل.¦Обведите умножение. Оно первое.
+151¦Multiplication first: {0}¦الضرب أوّلًا: {0}¦Сначала умножение: {0}
+152¦Multiplication and division come before addition and subtraction. A product is a "package" that must be opened first.¦الضرب والقسمة قبل الجمع والطرح. الضرب هو "رزمة" يجب فتحها أوّلًا.¦Умножение и деление идут раньше сложения и вычитания. Произведение — это «посылка», которую нужно открыть первой.
+153¦Rewrite: {0}¦نكتب من جديد: {0}¦Переписываем: {0}
+154¦Copy everything else unchanged, so that no sign gets lost.¦ننسخ كلّ الباقي بدون تغيير، حتى لا نفقد أيّ إشارة.¦Остальное переписываем без изменений, чтобы не потерять знак.
+155¦From left to right: {0}, then {1}. Answer: {2}¦من اليسار إلى اليمين: {0}، ثمّ {1}. الجواب: {2}¦Слева направо: {0}, затем {1}. Ответ: {2}
+156¦When only addition and subtraction are left, work in order.¦عندما يبقى جمع وطرح فقط، نحلّ حسب الترتيب.¦Когда остались только сложение и вычитание, считаем по порядку.
+157¦Check the end: subtracting a negative number turns into a plus.¦افحصوا النهاية: نطرح عددًا سالبًا، وهذا يتحوّل إلى زائد.¦Проверьте конец: вычитаем отрицательное число, а это превращается в плюс.
+158¦There is a division and also a multiplication. Do both before adding and subtracting.¦هنا توجد قسمة ويوجد ضرب أيضًا. حلّوا الاثنين قبل الجمع والطرح.¦Здесь есть и деление, и умножение. Выполните оба до сложения и вычитания.
+159¦Division: {0}¦قسمة: {0}¦Деление: {0}
+160¦Multiplication and division before addition and subtraction.¦الضرب والقسمة قبل الجمع والطرح.¦Умножение и деление — раньше сложения и вычитания.
+161¦Multiplication: {0}¦ضرب: {0}¦Умножение: {0}
+162¦Different signs give a negative result.¦إشارتان مختلفتان تعطيان نتيجة سالبة.¦Разные знаки дают отрицательный результат.
+163¦Answer: {0}¦الجواب: {0}¦Ответ: {0}
+164¦Now we only add.¦الآن نجمع فقط.¦Теперь только складываем.
+165¦A minus divided by a minus gives a plus.¦ناقص قسمة ناقص يعطي زائدًا.¦Минус разделить на минус даёт плюс.
+166¦Check again what you get inside the parentheses.¦افحصوا مرّة أخرى ما ينتج داخل الأقواس.¦Проверьте ещё раз, что получается в скобках.
+167¦First solve what is inside the parentheses.¦نحلّ أوّلًا ما بداخل الأقواس.¦Сначала решаем то, что в скобках.
+168¦Parentheses: {0}¦الأقواس: {0}¦Скобки: {0}
+169¦Parentheses always come first. They say "me first".¦الأقواس دائمًا أوّلًا، فهي تقول "أنا أوّلًا".¦Скобки всегда первые, они говорят: «Сначала я».
+170¦The same signs give a positive result.¦إشارتان متشابهتان تعطيان نتيجة موجبة.¦Одинаковые знаки дают положительный результат.
+171¦Add: {0}. Answer: {1}¦نجمع: {0}. الجواب: {1}¦Складываем: {0}. Ответ: {1}
+172¦Addition comes last.¦الجمع يأتي أخيرًا.¦Сложение — в последнюю очередь.
+173¦Check the sign in the last division.¦افحصوا الإشارة في القسمة الأخيرة.¦Проверьте знак в последнем делении.
+174¦A fraction bar works like parentheses: solve the numerator on its own and the denominator on its own.¦خطّ الكسر يتصرّف مثل الأقواس: حلّوا البسط وحده والمقام وحده.¦Дробная черта работает как скобки: посчитайте отдельно числитель и отдельно знаменатель.
+175¦Numerator: {0}¦البسط: {0}¦Числитель: {0}
+176¦Inside the numerator there is still an order of operations: division before subtraction.¦داخل البسط يوجد أيضًا ترتيب عمليات: القسمة قبل الطرح.¦В числителе тоже есть порядок действий: деление раньше вычитания.
+177¦Denominator: {0}¦المقام: {0}¦Знаменатель: {0}
+178¦Here too, multiplication before subtraction.¦هنا أيضًا الضرب قبل الطرح.¦Здесь тоже умножение раньше вычитания.
+179¦Divide: {0}. Answer: {1}¦نقسم: {0}. الجواب: {1}¦Делим: {0}. Ответ: {1}
+180¦A fraction bar is a division sign, so the sign rule works here too.¦خطّ الكسر هو إشارة قسمة، لذلك تعمل قاعدة الإشارات هنا أيضًا.¦Дробная черта — это знак деления, поэтому правило знаков действует и здесь.
+181¦The number is right. What about the sign?¦العدد صحيح. ماذا عن الإشارة؟¦Число верное. А что со знаком?
+182¦Dividing by a fraction = multiplying by its reciprocal.¦القسمة على كسر = الضرب بمقلوبه.¦Деление на дробь = умножение на обратную дробь.
+183¦Flip the fraction: the reciprocal of {0} is {1}¦نقلب الكسر: مقلوب {0} هو {1}¦Переворачиваем дробь: обратная к {0} — это {1}
+184¦How many times does {0} fit into one whole? {1} times. So dividing by {2} is like multiplying by {3}.¦كم مرّة يدخل {0} في واحد كامل؟ {1} مرّات. لذلك القسمة على {2} مثل الضرب بـ {3}.¦Сколько раз {0} помещается в одном целом? {1}#[# раз|# раза|# раз]. Поэтому делить на {2} — всё равно что умножать на {3}.
+185¦Multiply: {0}. Answer: {1}¦نضرب: {0}. الجواب: {1}¦Умножаем: {0}. Ответ: {1}
+186¦The sign does not change when we flip a fraction. After that the usual sign rule applies.¦الإشارة لا تتغيّر عندما نقلب الكسر. بعد ذلك تعمل قاعدة الإشارات العادية.¦Когда переворачиваем дробь, знак не меняется. Дальше действует обычное правило знаков.
+187¦Multiplication comes before addition and subtraction.¦الضرب قبل الجمع والطرح.¦Умножение — раньше сложения и вычитания.
+188¦Parentheses come before everything.¦الأقواس قبل كلّ شيء.¦Скобки — раньше всего.
+189¦Division comes before addition and subtraction.¦القسمة قبل الجمع والطرح.¦Деление — раньше сложения и вычитания.
+190¦What do we do first? (No need to calculate){0}¦ماذا نفعل أوّلًا؟ (لا حاجة إلى الحساب){0}¦Что делаем первым? (Вычислять не нужно){0}
+191¦Parentheses, then multiplication and division, and finally addition and subtraction.¦الأقواس، ثمّ الضرب والقسمة، وفي النهاية الجمع والطرح.¦Скобки, потом умножение и деление, в конце сложение и вычитание.
+192¦First: {0}¦أوّلًا: {0}¦Сначала: {0}
+193¦ This is a fixed agreement, so that everyone gets the same answer.¦ هذا اتّفاق ثابت، حتى يحصل الجميع على الجواب نفسه.¦ Это общая договорённость, чтобы у всех получался один и тот же ответ.
+194¦Line 1 has a subtraction and a multiplication, and the multiplication comes first: {0}¦في السطر 1 يوجد طرح وضرب، والضرب أوّلًا: {0}¦В строке 1 есть вычитание и умножение, умножение первое: {0}
+195¦Multiplication before addition and subtraction.¦الضرب قبل الجمع والطرح.¦Умножение раньше сложения и вычитания.
+196¦In line 2 they subtracted first. Correct: {0}¦في السطر 2 طرحوا أوّلًا. الصحيح: {0}¦В строке 2 сначала вычли. Правильно: {0}
+197¦We work from left to right only when all the operations are of the same level.¦نعمل من اليسار إلى اليمين فقط عندما تكون كلّ العمليات من الدرجة نفسها.¦Слева направо считаем, только когда все действия одной ступени.
+198¦Mark on the coordinate plane: {0}¦عيّنوا في هيئة المحاور: {0}¦Отметьте в системе координат: {0}
+199¦The first number is x (right or left), and the second is y (up or down).¦العدد الأوّل هو x (يمينًا أو يسارًا)، والثاني هو y (إلى أعلى أو إلى أسفل).¦Первое число — x (вправо или влево), второе — y (вверх или вниз).
+200¦{0}: from the origin go {1} {2}, then {3}¦{0}: من نقطة الأصل نسير {1} {2}، ثمّ {3}¦{0}: от начала координат идём на {1} {2}, затем {3}
+201¦{0} down¦{0} إلى أسفل¦на {0} вниз
+202¦{0} up¦{0} إلى أعلى¦на {0} вверх
+203¦stay on the x-axis¦نبقى على المحور x¦остаёмся на оси x
+204¦First x, then y. {=One} first runs along the path, and only then jumps up or down.¦أوّلًا x ثمّ y. {=the} {~يركض~تركض} أوّلًا على طول الطريق، وبعدها فقط {~يقفز~تقفز} إلى أعلى أو إلى أسفل.¦Сначала x, потом y. {=The} сначала бежит по дорожке и только потом прыгает вверх или вниз.
+205¦What are the coordinates of point A?¦ما إحداثيات النقطة A؟¦Каковы координаты точки A?
+206¦You swapped x and y. x is the axis that lies flat.¦بدّلتم بين x و y. المحور x هو المحور الأفقي.¦Вы перепутали x и y. x — это лежащая ось.
+207¦Check: right or left of the origin?¦افحصوا: على يمين نقطة الأصل أم على يسارها؟¦Проверьте: вправо или влево от начала координат?
+208¦You swapped x and y. y is the axis that stands up.¦بدّلتم بين x و y. المحور y هو المحور العمودي.¦Вы перепутали x и y. y — это стоящая ось.
+209¦Check: up or down from the origin?¦افحصوا: أعلى نقطة الأصل أم أسفلها؟¦Проверьте: вверх или вниз от начала координат?
+210¦Go down or up from the point to the x-axis to read x.¦انزلوا أو اصعدوا من النقطة حتى المحور x لقراءة x.¦Спуститесь или поднимитесь от точки до оси x, чтобы прочитать x.
+211¦x: the point is opposite {0} on the horizontal axis¦x: تقع النقطة مقابل {0} على المحور الأفقي¦x: точка находится напротив {0} на горизонтальной оси
+212¦Right is positive, left is negative.¦اليمين موجب، واليسار سالب.¦Вправо — плюс, влево — минус.
+213¦y: the point is opposite {0} on the vertical axis. Answer: {1}¦y: تقع النقطة مقابل {0} على المحور العمودي. الجواب: {1}¦y: точка находится напротив {0} на вертикальной оси. Ответ: {1}
+214¦Up is positive, down is negative.¦الأعلى موجب، والأسفل سالب.¦Вверх — плюс, вниз — минус.
+215¦right and up¦إلى اليمين وإلى أعلى¦вправо и вверх
+216¦left and up¦إلى اليسار وإلى أعلى¦влево и вверх
+217¦left and down¦إلى اليسار وإلى أسفل¦влево и вниз
+218¦right and down¦إلى اليمين وإلى أسفل¦вправо и вниз
+219¦In which direction from the origin is the point {0}?¦في أيّ اتّجاه من نقطة الأصل تقع النقطة {0}؟¦В каком направлении от начала координат находится точка {0}?
+220¦Look only at the signs.¦انظروا فقط إلى الإشارات.¦Смотрите только на знаки.
+221¦{0}, so {1}¦{0} لذلك {1}¦{0}, значит, {1}
+222¦Positive x = right, negative x = left.¦x موجب = يمين، x سالب = يسار.¦x положительный = вправо, x отрицательный = влево.
+223¦{0}, so {1}. Answer: {2}¦{0} لذلك {1}. الجواب: {2}¦{0}, значит, {1}. Ответ: {2}
+224¦up¦إلى أعلى¦вверх
+225¦down¦إلى أسفل¦вниз
+226¦Positive y = up, negative y = down.¦y موجب = أعلى، y سالب = أسفل.¦y положительный = вверх, y отрицательный = вниз.
+227¦We need to write {0} and {1} on the positive part of the y-axis. Which one is closer to the origin?¦على الجزء الموجب من المحور y يجب أن نكتب {0} و {1}. أيّهما أقرب إلى نقطة الأصل؟¦На положительной части оси y нужно написать {0} и {1}. Какое из них ближе к началу координат?
+228¦It does not matter¦لا فرق¦Без разницы
+229¦And what do we write at the top end of the axis?¦وماذا نكتب عند الطرف العلوي للمحور؟¦А что пишем на верхнем конце оси?
+230¦The largest number¦العدد الأكبر¦Самое большое число
+231¦1¦1¦1
+232¦0¦0¦0
+233¦We start counting from 0, which is where the axes meet.¦نبدأ العدّ من 0، الموجود عند التقاء المحورين.¦Счёт начинается с 0, он в точке пересечения осей.
+234¦0 is at the origin, so {0} is closer¦0 موجود في نقطة الأصل، لذلك {0} أقرب¦0 находится в начале координат, поэтому {0} ближе
+235¦The number tells how many steps the point is from the origin.¦العدد يخبرنا كم خطوة تبعد النقطة عن نقطة الأصل.¦Число показывает, на сколько шагов точка удалена от начала координат.
+236¦The largest number is at the top¦في الأعلى يوجد العدد الأكبر¦Наверху — самое большое число
+237¦On the y-axis the numbers grow as we go up, like the floors of a building.¦على المحور y تكبر الأعداد كلّما صعدنا، مثل طوابق البناية.¦На оси y числа растут снизу вверх, как этажи в доме.
+238¦ABCD is a rectangle with sides parallel to the axes. Given: {0}, {1}. Find A and C.¦ABCD مستطيل أضلاعه موازية للمحورين. معطى: {0}، {1}. جدوا A و C.¦ABCD — прямоугольник, стороны которого параллельны осям. Дано: {0}, {1}. Найдите A и C.
+239¦A is exactly above D, and at the same height as B.¦تقع A فوق D بالضبط، وعلى ارتفاع B نفسه.¦A находится точно над D и на той же высоте, что B.
+240¦A is above D, so they have the same x. A is at the height of B, so they have the same y: {0}¦A فوق D ولذلك لهما x نفسه. A على ارتفاع B ولذلك لهما y نفسه: {0}¦A над D, поэтому у них одинаковый x. A на высоте B, поэтому у них одинаковый y: {0}
+241¦In such a rectangle, points on a vertical side share x, and points on a horizontal side share y.¦في مستطيل كهذا، النقاط على ضلع عمودي لها x نفسه، والنقاط على ضلع أفقي لها y نفسه.¦В таком прямоугольнике у точек вертикальной стороны общий x, а у точек горизонтальной — общий y.
+242¦C is below B and at the height of D: {0}¦C تحت B وعلى ارتفاع D: {0}¦C под B и на высоте D: {0}
+243¦The same idea in the opposite corner.¦الفكرة نفسها في الزاوية المقابلة.¦Та же идея в противоположном углу.
+244¦What is the length of the segment that connects {0} and {1}?¦ما طول القطعة التي تصل بين {0} و {1}؟¦Какова длина отрезка, соединяющего {0} и {1}?
+245¦Length¦الطول¦Длина
+246¦units¦وحدات¦единиц
+247¦A length is always positive.¦الطول موجب دائمًا.¦Длина всегда положительная.
+248¦If the points are on both sides of the axis, add the distances.¦إذا كانت النقطتان على جانبي المحور، نجمع المسافات.¦Если точки по разные стороны оси, складываем расстояния.
+249¦The {0}-coordinate is the same, so look only at {1}.¦الإحداثي {0} متساوٍ، لذلك ننظر فقط إلى {1}.¦Координата {0} одинаковая, поэтому смотрим только на {1}.

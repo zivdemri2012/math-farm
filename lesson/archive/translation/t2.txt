@@ -1,0 +1,230 @@
+250¦Both points have the same {0}, so the segment is {1}¦للنقطتين {0} نفسه، لذلك القطعة {1}¦У обеих точек одинаковая координата {0}, поэтому отрезок {1}
+251¦vertical¦عمودية¦вертикальный
+252¦horizontal¦أفقية¦горизонтальный
+253¦Only the other coordinate changes, and it determines the length.¦الإحداثي الآخر فقط يتغيّر، وهو يحدّد الطول.¦Меняется только вторая координата, она и определяет длину.
+254¦The larger minus the smaller: {0}. Answer: {1}¦الكبير ناقص الصغير: {0}. الجواب: {1}¦Большее минус меньшее: {0}. Ответ: {1}
+255¦Minus a minus turns into a plus, so the length comes out positive.¦ناقص الناقص يتحوّل إلى زائد، لذلك ينتج طول موجب.¦Минус и минус подряд превращаются в плюс, поэтому длина получается положительной.
+256¦You can simply count squares between the two points.¦يمكن ببساطة عدّ المربّعات بين النقطتين.¦Можно просто посчитать клетки между двумя точками.
+257¦{=Field}: {0} meters long and {1} meters wide. What is its area?¦{=field}: الطول {0} م والعرض {1} م. ما المساحة؟¦{=Field}: длина {0} м, ширина {1} м. Какова площадь?
+258¦Area¦المساحة¦Площадь
+259¦That is the perimeter (the fence around it). The area is what is inside the fence.¦هذا هو المحيط (السياج من حوله). المساحة هي ما بداخل السياج.¦Это периметр (забор вокруг). Площадь — это то, что внутри забора.
+260¦The area of a rectangle is found by multiplying.¦مساحة المستطيل نحسبها بالضرب.¦Площадь прямоугольника находят умножением.
+261¦Units:¦الوحدات:¦Единицы:
+262¦m²¦م²¦м²
+263¦m¦م¦м
+264¦cm¦سم¦см
+265¦Area of a rectangle = length × width.¦مساحة المستطيل = الطول × العرض.¦Площадь прямоугольника = длина × ширина.
+266¦Formula: length × width¦القانون: الطول × العرض¦Формула: длина × ширина
+267¦Imagine {0} rows, and in every row {1} squares of one meter by one meter.¦يمكن أن نتخيّل {0}#[صفًّا واحدًا|صفّين|# صفوف|# صفًّا]، وفي كلّ صفّ {1}#[مربّع واحد|مربّعان|# مربّعات|# مربّعًا] من متر في متر.¦Представьте {0}#[# ряд|# ряда|# рядов], а в каждом ряду {1}#[# квадрат|# квадрата|# квадратов] метр на метр.
+268¦Substitute: {0}. Answer: {1} m²¦نعوّض: {0}. الجواب: {1} م²¦Подставляем: {0}. Ответ: {1} м²
+269¦We multiply meters by meters, so the unit is a square meter.¦نضرب مترًا في متر، لذلك الوحدة هي متر مربّع.¦Умножаем метры на метры, поэтому единица — квадратный метр.
+270¦In triangle MKL, the segment LT is the height to side MK. Given: MK = {0} cm, LT = {1} cm, LK = {2} cm. What is the area of the triangle? Note: one of the numbers is extra.¦في المثلّث MKL القطعة LT هي الارتفاع على الضلع MK. معطى: MK = {0} سم، LT = {1} سم، LK = {2} سم. ما مساحة المثلّث؟ انتبهوا: أحد المعطيات زائد.¦В треугольнике MKL отрезок LT — высота к стороне MK. Дано: MK = {0} см, LT = {1} см, LK = {2} см. Какова площадь треугольника? Внимание: одно из данных лишнее.
+271¦Almost! A triangle is half of a rectangle, so the division by 2 is missing.¦تقريبًا! المثلّث هو نصف مستطيل، لذلك تنقص القسمة على 2.¦Почти! Треугольник — это половина прямоугольника, не хватает деления на 2.
+272¦{0} is the extra number. You need the height and the side it is perpendicular to.¦{0} هو المعطى الزائد. نحتاج إلى الارتفاع وإلى الضلع الذي يعامده.¦{0} — лишнее данное. Нужны высота и сторона, которой она перпендикулярна.
+273¦The height LT is perpendicular to MK, not to LK.¦الارتفاع LT يعامد MK وليس LK.¦Высота LT перпендикулярна MK, а не LK.
+274¦cm²¦سم²¦см²
+275¦Find the height, and then the side it is perpendicular to.¦ابحثوا عن الارتفاع، ثمّ عن الضلع الذي يعامده.¦Найдите высоту, а затем сторону, которой она перпендикулярна.
+276¦The height is LT, and it is perpendicular to MK. So LK is extra¦الارتفاع هو LT، وهو يعامد MK. لذلك LK زائد¦Высота — LT, она перпендикулярна MK. Значит, LK — лишнее
+277¦The formula uses only a pair that meets at a right angle.¦في القانون نستعمل فقط زوجًا يلتقي بزاوية قائمة.¦В формуле используем только пару, которая встречается под прямым углом.
+278¦That is the area of the rectangle around the triangle.¦هذه مساحة المستطيل الذي يحيط بالمثلّث.¦Это площадь прямоугольника, в который помещается треугольник.
+279¦{0}. Answer: {1} cm²¦{0}. الجواب: {1} سم²¦{0}. Ответ: {1} см²
+280¦The triangle takes up exactly half of the rectangle. cm times cm gives cm².¦يشغل المثلّث بالضبط نصف المستطيل. سم ضرب سم يعطي سم².¦Треугольник занимает ровно половину прямоугольника. См на см даёт см².
+281¦The area of a yard whose length and width were measured in meters¦مساحة ساحة قيس طولها وعرضها بالأمتار¦Площадь двора, длину и ширину которого измерили в метрах
+282¦m³¦م³¦м³
+283¦The length of a height in a triangle, measured in centimeters¦طول ارتفاع في مثلّث قيس بالسنتيمترات¦Длина высоты треугольника, измеренная в сантиметрах
+284¦degrees¦درجات¦градусы
+285¦The area of a triangle whose sides were measured in centimeters¦مساحة مثلّث قيست أضلاعه بالسنتيمترات¦Площадь треугольника, стороны которого измерили в сантиметрах
+286¦The perimeter of a fence, measured in meters¦محيط سياج قيس بالأمتار¦Периметр забора, измеренный в метрах
+287¦The size of an angle¦مقدار زاوية¦Величина угла
+288¦Which unit do we use? {0}.¦أيّ وحدة نستعمل؟ {0}.¦Какую единицу используем? {0}.
+289¦Area = square units. Length and perimeter = regular units.¦المساحة = وحدات مربّعة. الطول والمحيط = وحدات عادية.¦Площадь = квадратные единицы. Длина и периметр = обычные единицы.
+290¦For area we multiply length by length, so the unit is "square". For length and perimeter we only measure or add lengths.¦في المساحة نضرب طولًا بطول، ولذلك تكون الوحدة "مربّعة". في الطول والمحيط نقيس الأطوال أو نجمعها فقط.¦Для площади умножаем длину на длину, поэтому единица «квадратная». Длину и периметр только измеряем или складываем.
+291¦Given triangle ABC: {0}, {1}, {2}. AD is the height to side BC. Find the lengths and the area.¦معطى المثلّث ABC: {0}، {1}، {2}. AD هو الارتفاع على الضلع BC. جدوا الأطوال والمساحة.¦Дан треугольник ABC: {0}, {1}, {2}. AD — высота к стороне BC. Найдите длины и площадь.
+292¦The division by 2 is missing.¦تنقص القسمة على 2.¦Не хватает деления на 2.
+293¦BC is horizontal: the difference of the x values. AD is vertical: the difference of the y values.¦BC أفقي: الفرق بين قيمتَي x. AD عمودي: الفرق بين قيمتَي y.¦BC горизонтальный: разность x. AD вертикальный: разность y.
+294¦B and C are at the same height, so the length is the difference of their x-coordinates.¦B و C على الارتفاع نفسه، لذلك الطول هو الفرق بين إحداثيَّي x.¦B и C на одной высоте, поэтому длина — это разность координат x.
+295¦D is exactly below A, so the length is the difference of their y-coordinates.¦تقع D تحت A بالضبط، لذلك الطول هو الفرق بين إحداثيَّي y.¦D находится точно под A, поэтому длина — это разность координат y.
+296¦{0}. Area: {1}¦{0}. المساحة: {1}¦{0}. Площадь: {1}
+297¦The side times the height to it, divided by 2.¦الضلع ضرب الارتفاع عليه، مقسومًا على 2.¦Сторону умножить на высоту к ней и разделить на 2.
+298¦The area of a triangle is {0} cm², and one of its sides is {1} cm. How long is the height to this side?¦مساحة مثلّث هي {0} سم²، وأحد أضلاعه {1} سم. ما طول الارتفاع على هذا الضلع؟¦Площадь треугольника {0} см², одна из его сторон {1} см. Какова длина высоты к этой стороне?
+299¦The area of a rectangle is {0} cm², and its length is {1} cm. What is its width?¦مساحة مستطيل هي {0} سم²، وطوله {1} سم. ما عرضه؟¦Площадь прямоугольника {0} см², его длина {1} см. Какова его ширина?
+300¦Height¦الارتفاع¦Высота
+301¦Width¦العرض¦Ширина
+302¦In a triangle you first have to double the area.¦في المثلّث يجب أوّلًا ضرب المساحة في 2.¦В треугольнике сначала нужно удвоить площадь.
+303¦The opposite of multiplication is division.¦العملية العكسية للضرب هي القسمة.¦Действие, обратное умножению, — деление.
+304¦Work backwards from the formula.¦نعمل بعكس القانون.¦Идём по формуле в обратную сторону.
+305¦Multiply the area by 2: {0}¦نضرب المساحة في 2: {0}¦Умножаем площадь на 2: {0}
+306¦In the formula we divided by 2, so on the way back we multiply by 2.¦في القانون قسمنا على 2، لذلك في طريق العودة نضرب في 2.¦В формуле мы делили на 2, поэтому на обратном пути умножаем на 2.
+307¦Divide by the side: {0}. Answer: {1} cm¦نقسم على الضلع: {0}. الجواب: {1} سم¦Делим на сторону: {0}. Ответ: {1} см
+308¦Division undoes multiplication.¦القسمة تلغي الضرب.¦Деление отменяет умножение.
+309¦{0}. Answer: {1} cm¦{0}. الجواب: {1} سم¦{0}. Ответ: {1} см
+310¦length × width = area, so area ÷ length = width.¦الطول × العرض = المساحة، لذلك المساحة ÷ الطول = العرض.¦длина × ширина = площадь, поэтому площадь ÷ длина = ширина.
+311¦The area of a triangle with side {0} cm and height {1} cm. Where is the mistake?¦مساحة مثلّث ضلعه {0} سم وارتفاعه {1} سم. أين الخطأ؟¦Площадь треугольника со стороной {0} см и высотой {1} см. Где ошибка?
+312¦Area = side × height ÷ 2¦المساحة = الضلع × الارتفاع ÷ 2¦Площадь = сторона × высота ÷ 2
+313¦Answer: {0} cm¦الجواب: {0} سم¦Ответ: {0} см
+314¦The calculation itself is correct¦الحساب نفسه صحيح¦Сам расчёт верный
+315¦The formula, the multiplication and the division are fine.¦القانون والضرب والقسمة صحيحة.¦Формула, умножение и деление верные.
+316¦The unit is wrong. It should be {0} cm²¦الوحدة خاطئة. يجب أن تكون {0} سم²¦Единица неверная. Нужно {0} см²
+317¦Area is always measured in square units.¦المساحة تُقاس دائمًا بوحدات مربّعة.¦Площадь всегда измеряют в квадратных единицах.
+318¦Area = side × height¦المساحة = الضلع × الارتفاع¦Площадь = сторона × высота
+319¦Answer: {0} cm²¦الجواب: {0} سم²¦Ответ: {0} см²
+320¦The formula is missing ÷ 2¦في القانون ينقص ÷ 2¦В формуле не хватает ÷ 2
+321¦Without the division we get the area of a rectangle, and the triangle is half of it.¦بدون القسمة نحصل على مساحة مستطيل، والمثلّث هو نصفه.¦Без деления получается площадь прямоугольника, а треугольник — его половина.
+322¦The correct answer: {0} cm²¦الجواب الصحيح: {0} سم²¦Правильный ответ: {0} см²
+323¦What is the size of angle C?¦ما مقدار الزاوية C؟¦Чему равен угол C?
+324¦That is the sum of the two known angles. How much is missing up to 180?¦هذا مجموع الزاويتين المعلومتين. كم ينقص حتى 180؟¦Это сумма двух известных углов. Сколько не хватает до 180?
+325¦In a triangle the sum is 180, not 360.¦في المثلّث المجموع هو 180 وليس 360.¦В треугольнике сумма 180, а не 360.
+326¦The angles of a triangle add up to 180°.¦مجموع زوايا المثلّث هو 180°.¦Сумма углов треугольника равна 180°.
+327¦Add the known ones: {0}¦نجمع المعلومتين: {0}¦Складываем известные: {0}
+328¦To know how much of the 180 is already "taken".¦لنعرف كم صار "محجوزًا" من الـ 180.¦Чтобы узнать, сколько из 180 уже «занято».
+329¦The angles of every triangle add up to 180°. If you cut off the three corners and put them side by side, you get a straight line.¦مجموع الزوايا في كلّ مثلّث هو 180°. إذا قصصنا الزوايا الثلاث وألصقناها معًا، نحصل على خطّ مستقيم.¦Сумма углов любого треугольника равна 180°. Если отрезать три уголка и приложить их друг к другу, получится прямая линия.
+330¦In a right triangle, what is the size of angle A?¦في مثلّث قائم الزاوية، ما مقدار الزاوية A؟¦Чему равен угол A в прямоугольном треугольнике?
+331¦Do not forget the right angle, it is part of the sum too.¦لا تنسوا الزاوية القائمة، فهي أيضًا جزء من المجموع.¦Не забудьте прямой угол, он тоже входит в сумму.
+332¦The little square in the corner means 90°.¦المربّع الصغير في الزاوية يعني 90°.¦Маленький квадратик в углу означает 90°.
+333¦Angle B is {0}¦الزاوية B هي {0}¦Угол B равен {0}
+334¦This is how a right angle is marked: a little square in the corner.¦هكذا نشير إلى زاوية قائمة: مربّع صغير في الزاوية.¦Так отмечают прямой угол: маленьким квадратиком.
+335¦The angles of a triangle add up to 180°.¦مجموع زوايا المثلّث 180°.¦Сумма углов треугольника 180°.
+336¦In a right triangle the two acute angles together make 90: {0}¦في المثلّث القائم الزاوية مجموع الزاويتين الحادّتين هو 90: {0}¦В прямоугольном треугольнике два острых угла вместе дают 90: {0}
+337¦What is the size of the angle marked with a question mark?¦ما مقدار الزاوية المشار إليها بعلامة استفهام؟¦Чему равен угол, отмеченный вопросительным знаком?
+338¦These angles are not equal, they complete each other to a straight line.¦هاتان الزاويتان غير متساويتين، بل تكمّل إحداهما الأخرى إلى خطّ مستقيم.¦Эти углы не равны, они дополняют друг друга до прямой.
+339¦A straight line is 180, not 90.¦الخطّ المستقيم هو 180 وليس 90.¦Прямая — это 180, а не 90.
+340¦The two angles sit together on a straight line.¦تقع الزاويتان معًا على خطّ مستقيم.¦Оба угла вместе лежат на прямой.
+341¦The angles are next to each other, and their sum is {0}¦الزاويتان متجاورتان، ومجموعهما {0}¦Углы смежные, их сумма {0}
+342¦A straight line is half a turn, and half a turn is 180°.¦الخطّ المستقيم هو نصف دورة، ونصف الدورة هو 180°.¦Прямая — это пол-оборота, а пол-оборота — это 180°.
+343¦Subtract the known part from the whole.¦نطرح الجزء المعلوم من الكلّ.¦Вычитаем известную часть из целого.
+344¦Two straight lines cross. What is the size of the angle marked with a question mark?¦مستقيمان يتقاطعان. ما مقدار الزاوية المشار إليها بعلامة استفهام؟¦Две прямые пересекаются. Чему равен угол, отмеченный вопросительным знаком?
+345¦The angles are opposite each other. What do we know about vertical angles?¦الزاويتان متقابلتان. ماذا نعرف عن الزوايا المتقابلة بالرأس؟¦Углы расположены друг напротив друга. Что мы знаем о вертикальных углах?
+346¦These angles are next to each other, not vertical.¦هاتان الزاويتان متجاورتان وليستا متقابلتين بالرأس.¦Эти углы смежные, а не вертикальные.
+347¦The angles are opposite each other.¦تقع الزاويتان إحداهما مقابل الأخرى.¦Углы расположены друг напротив друга.
+348¦The angles are next to each other on a straight line.¦تقع الزاويتان إحداهما بجانب الأخرى على خطّ مستقيم.¦Углы расположены рядом на одной прямой.
+349¦These are vertical angles: opposite each other¦هاتان زاويتان متقابلتان بالرأس: إحداهما مقابل الأخرى¦Это вертикальные углы: друг напротив друга
+350¦These are angles on a straight line: next to each other¦هاتان زاويتان متجاورتان: إحداهما بجانب الأخرى على خطّ مستقيم¦Это смежные углы: рядом на одной прямой
+351¦First identify the kind of angles, then choose the rule.¦نحدّد أوّلًا نوع الزوايا، ثمّ نختار النظرية.¦Сначала определяем вид углов, затем выбираем теорему.
+352¦Vertical angles are equal. Answer: {0}¦الزوايا المتقابلة بالرأس متساوية. الجواب: {0}¦Вертикальные углы равны. Ответ: {0}
+353¦Both of them complete the same neighboring angle to 180, so they are equal.¦كلتاهما تكمّل الزاوية المجاورة نفسها إلى 180، لذلك هما متساويتان.¦Оба дополняют один и тот же соседний угол до 180, поэтому они равны.
+354¦Angles on a straight line add up to 180°.¦مجموع الزاويتين المتجاورتين هو 180°.¦Сумма смежных углов равна 180°.
+355¦OC bisects angle AOB. Given: angle COB is {0}. What is the size of angle AOB?¦OC ينصّف الزاوية AOB. معطى: الزاوية COB هي {0}. ما مقدار الزاوية AOB؟¦OC — биссектриса угла AOB. Дано: угол COB равен {0}. Чему равен угол AOB?
+356¦OC bisects angle AOB. Given: angle AOB is {0}. What is the size of angle COB?¦OC ينصّف الزاوية AOB. معطى: الزاوية AOB هي {0}. ما مقدار الزاوية COB؟¦OC — биссектриса угла AOB. Дано: угол AOB равен {0}. Чему равен угол COB?
+357¦AOB is the big angle, so it should come out larger.¦AOB هي الزاوية الكبيرة، لذلك يجب أن تكون أكبر.¦AOB — большой угол, поэтому он должен получиться больше.
+358¦COB is only part of the angle, so it is smaller.¦COB هي جزء فقط من الزاوية، لذلك هي أصغر.¦COB — только часть угла, поэтому он меньше.
+359¦An angle bisector splits the angle into two equal parts.¦منصّف الزاوية يقسمها إلى جزأين متساويين.¦Биссектриса делит угол на две равные части.
+360¦An angle bisector is like cutting {=half} exactly in half: two equal parts.¦منصّف الزاوية يشبه قطع {=half} إلى نصفين بالضبط: جزآن متساويان.¦Биссектриса — это как разрезать {=half} ровно пополам: две равные части.
+361¦OC bisects angle AOB, and OD bisects angle COB. Given: angle AOB is {0}. Find the angles.¦OC ينصّف الزاوية AOB، و OD ينصّف الزاوية COB. معطى: الزاوية AOB هي {0}. جدوا الزوايا.¦OC — биссектриса угла AOB, OD — биссектриса угла COB. Дано: угол AOB равен {0}. Найдите углы.
+362¦That is the whole angle.¦هذه هي الزاوية كلّها.¦Это весь угол.
+363¦That is angle DOB. AOD goes from A to D.¦هذه الزاوية DOB. الزاوية AOD تمتدّ من A حتى D.¦Это угол DOB. AOD идёт от A до D.
+364¦AOD is larger: it includes both AOC and COD.¦AOD أكبر: فهي تشمل AOC و COD معًا.¦AOD больше: он включает и AOC, и COD.
+365¦Start with COB, which is half of the big angle.¦ابدؤوا بـ COB، وهي نصف الزاوية الكبيرة.¦Начните с COB: это половина большого угла.
+366¦{0}. AOC is also {1}¦{0}. أيضًا AOC تساوي {1}¦{0}. AOC тоже равен {1}
+367¦OC splits the big angle into two equal parts.¦OC ينصّف الزاوية الكبيرة إلى جزأين متساويين.¦OC делит большой угол на две равные части.
+368¦OD splits COB into two equal parts.¦OD ينصّف COB إلى جزأين متساويين.¦OD делит COB на две равные части.
+369¦{0}. Answers: {1} and {2}¦{0}. الجوابان: {1} و {2}¦{0}. Ответы: {1} и {2}
+370¦AOD is made of two parts: AOC plus COD.¦AOD مكوّنة من جزأين: AOC و COD.¦AOD состоит из двух частей: AOC и COD.
+371¦Calculate angles α and β.¦احسبوا الزاويتين α و β.¦Вычислите углы α и β.
+372¦That is the angle next to α, inside the left triangle.¦هذه هي الزاوية المجاورة لـ α، داخل المثلّث الأيسر.¦Это угол, смежный с α, внутри левого треугольника.
+373¦Reason for α:¦التعليل لـ α:¦Обоснование для α:
+374¦The angles of a triangle add up to 180°, and angles on a straight line add up to 180°¦مجموع زوايا المثلّث 180° ومجموع الزاويتين المتجاورتين 180°¦Сумма углов треугольника 180°, и сумма смежных углов 180°
+375¦Vertical angles are equal¦الزوايا المتقابلة بالرأس متساوية¦Вертикальные углы равны
+376¦An angle bisector splits the angle into two equal parts¦منصّف الزاوية يقسمها إلى جزأين متساويين¦Биссектриса делит угол на две равные части
+377¦That is α. Find β from the right triangle ABD.¦هذه α. أمّا β فنجدها من المثلّث القائم الزاوية ABD.¦Это α. А β находим из прямоугольного треугольника ABD.
+378¦Reason for β:¦التعليل لـ β:¦Обоснование для β:
+379¦The angles of a triangle add up to 180°¦مجموع زوايا المثلّث هو 180°¦Сумма углов треугольника равна 180°
+380¦Angles on a straight line add up to 180°¦مجموع الزاويتين المتجاورتين هو 180°¦Сумма смежных углов равна 180°
+381¦Start with triangle ACD: two of its angles are already known.¦ابدؤوا بالمثلّث ACD: زاويتان من زواياه معلومتان.¦Начните с треугольника ACD: два его угла уже известны.
+382¦In triangle ACD: {0}¦في المثلّث ACD: {0}¦В треугольнике ACD: {0}
+383¦α and ADC are next to each other on line CB, so their sum is 180°.¦α و ADC متجاورتان على الخطّ CB، لذلك مجموعهما 180°.¦α и ADC — смежные углы на прямой CB, поэтому их сумма 180°.
+384¦In triangle ABD: {0}. Answers: {1} and {2}¦في المثلّث ABD: {0}. الجوابان: {1} و {2}¦В треугольнике ABD: {0}. Ответы: {1} и {2}
+385¦Again the sum of the angles of a triangle, and this time one of them is a right angle.¦مرّة أخرى مجموع زوايا المثلّث، وهذه المرّة إحداها قائمة.¦Снова сумма углов треугольника, и на этот раз один из них прямой.
+386¦An exterior angle of a triangle equals the sum of the two angles that are not next to it: {0}¦الزاوية الخارجية للمثلّث تساوي مجموع الزاويتين غير المجاورتين لها: {0}¦Внешний угол треугольника равен сумме двух углов, не смежных с ним: {0}
+387¦Segments BD and EC cross at point A. Given: angle BAC is {0}, and EC is perpendicular to ED. What is the size of angle D?¦القطعتان BD و EC تتقاطعان في النقطة A. معطى: الزاوية BAC هي {0}، و EC يعامد ED. ما مقدار الزاوية D؟¦Отрезки BD и EC пересекаются в точке A. Дано: угол BAC равен {0}, EC перпендикулярен ED. Чему равен угол D?
+388¦Reason:¦التعليل:¦Обоснование:
+389¦That is the angle at A. D is the third angle in the triangle.¦هذه الزاوية عند A. الزاوية D هي الثالثة في المثلّث.¦Это угол при A. D — третий угол треугольника.
+390¦Do not forget the right angle at E.¦لا تنسوا الزاوية القائمة عند E.¦Не забудьте прямой угол при E.
+391¦Which angle in triangle AED is equal to angle BAC?¦أيّ زاوية في المثلّث AED تساوي الزاوية BAC؟¦Какой угол треугольника AED равен углу BAC?
+392¦Vertical angles are equal: they are opposite each other.¦الزوايا المتقابلة بالرأس متساوية: تقع إحداها مقابل الأخرى.¦Вертикальные углы равны: они расположены друг напротив друга.
+393¦EC is perpendicular to ED, and perpendicular means a right angle.¦EC يعامد ED، والتعامد يعني زاوية قائمة.¦EC перпендикулярен ED, а перпендикуляр означает прямой угол.
+394¦The angles of triangle AED add up to 180°.¦مجموع زوايا المثلّث AED هو 180°.¦Сумма углов треугольника AED равна 180°.
+395¦acute-angled¦حادّ الزوايا¦остроугольный
+396¦right-angled¦قائم الزاوية¦прямоугольный
+397¦obtuse-angled¦منفرج الزاوية¦тупоугольный
+398¦Two angles of a triangle are {0} and {1}. Find the third one and decide the type of the triangle.¦في مثلّث زاويتان: {0} و {1}. جدوا الثالثة وحدّدوا نوع المثلّث.¦В треугольнике два угла: {0} и {1}. Найдите третий и определите вид треугольника.
+399¦The third angle¦الزاوية الثالثة¦Третий угол
+400¦Type of triangle:¦نوع المثلّث:¦Вид треугольника:
+401¦The type is decided by the largest angle.¦يتحدّد النوع حسب الزاوية الكبرى.¦Вид определяется по самому большому углу.
+402¦The largest angle is {0}, so the triangle is {1}¦الزاوية الكبرى هي {0}، لذلك المثلّث {1}¦Самый большой угол — {0}, поэтому треугольник {1}
+403¦Larger than 90: obtuse-angled. Equal to 90: right-angled. All smaller than 90: acute-angled.¦أكبر من 90: منفرج الزاوية. تساوي 90: قائم الزاوية. كلّها أصغر من 90: حادّ الزوايا.¦Больше 90: тупоугольный. Равен 90: прямоугольный. Все меньше 90: остроугольный.
+404¦An angle bisector splits the angle into two equal parts¦منصّف الزاوية يقسمها إلى جزأين متساويين¦Биссектриса делит угол на две равные части
+405¦Perpendicular lines form a 90° angle¦المستقيمان المتعامدان يكوّنان زاوية مقدارها 90°¦Перпендикулярные прямые образуют угол 90°
+406¦Two angles of a triangle are {0}° and 60°, so the third is {1}°¦في مثلّث زاويتان مقدارهما {0}° و 60°، لذلك الثالثة {1}°¦Два угла треугольника — {0}° и 60°, поэтому третий — {1}°
+407¦Two angles sit together on a straight line. One is {0}°, so the other is {1}°¦زاويتان تقعان معًا على خطّ مستقيم. إحداهما {0}°، لذلك الثانية {1}°¦Два угла вместе лежат на прямой. Один {0}°, поэтому второй {1}°
+408¦Two straight lines cross. One angle is {0}°, so the angle opposite it is also {1}°¦مستقيمان يتقاطعان. إحدى الزوايا {0}°، لذلك الزاوية المقابلة لها أيضًا {1}°¦Две прямые пересекаются. Один угол {0}°, поэтому угол напротив него тоже {1}°
+409¦OC bisects an angle of {0}°, so there are now two angles of {1}°¦OC ينصّف زاوية مقدارها {0}°، لذلك نتجت زاويتان مقدار كلّ منهما {1}°¦OC — биссектриса угла {0}°, поэтому получились два угла по {1}°
+410¦Given that AB is perpendicular to BC, angle B is 90°¦معطى أنّ AB يعامد BC، لذلك الزاوية B هي 90°¦Дано, что AB перпендикулярен BC, поэтому угол B равен 90°
+411¦Which rule is the reason for this claim? {0}.¦أيّ نظرية تعلّل الادّعاء؟ {0}.¦Какая теорема обосновывает утверждение? {0}.
+412¦What do you see: a whole triangle? A straight line? Two crossing lines? A bisector?¦ماذا نرى: مثلّثًا كاملًا؟ خطًّا مستقيمًا؟ مستقيمين متقاطعين؟ منصّفًا؟¦Что мы видим: целый треугольник? Прямую? Две пересекающиеся прямые? Биссектрису?
+413¦Reason: {0}¦التعليل: {0}¦Обоснование: {0}
+414¦Look for the key word in the claim (triangle, straight line, cross, bisects, perpendicular), and it leads you to the rule.¦نبحث في الادّعاء عن الكلمة المفتاحية (مثلّث، خطّ مستقيم، يتقاطعان، ينصّف، يعامد)، وهي تقودنا إلى النظرية.¦Ищем в утверждении ключевое слово (треугольник, прямая, пересекаются, биссектриса, перпендикулярен), оно и ведёт к теореме.
+415¦Which way of writing is correct for the area of a triangle with side {0} and height {1}?¦أيّ كتابة صحيحة لحساب مساحة مثلّث ضلعه {0} وارتفاعه {1}؟¦Какая запись верна для площади треугольника со стороной {0} и высотой {1}?
+416¦An equals sign says that both sides are really equal. Check that.¦إشارة المساواة تقول إنّ الطرفين متساويان فعلًا. افحصوا ذلك.¦Знак равенства говорит, что обе стороны действительно равны. Проверьте это.
+417¦Write every calculation on its own line: {0}, then {1}¦نكتب كلّ حساب في سطر منفصل: {0}، ثمّ {1}¦Каждое вычисление пишем отдельной строкой: {0}, затем {1}
+418¦Writing {0} says that {1} equals {2}, and that is not true.¦في الكتابة {0} كتبنا أنّ {1} يساوي {2}، وهذا غير صحيح.¦В записи {0} получается, что {1} равно {2}, а это неверно.
+419¦In triangle ABC, angle A is {0} and angle B is {1}. Where is the mistake?¦في المثلّث ABC: الزاوية A هي {0} والزاوية B هي {1}. أين الخطأ؟¦В треугольнике ABC угол A равен {0}, а угол B равен {1}. Где ошибка?
+420¦The angles of a triangle add up to 360°¦مجموع زوايا المثلّث هو 360°¦Сумма углов треугольника равна 360°
+421¦The rule in line 1 is wrong: the sum is 180°¦النظرية في السطر 1 خاطئة: المجموع هو 180°¦Теорема в строке 1 неверна: сумма равна 180°
+422¦360° is the sum of the angles of a quadrilateral, or a full turn.¦360° هو مجموع زوايا الشكل الرباعي، أو دورة كاملة.¦360° — это сумма углов четырёхугольника или полный оборот.
+423¦Correct: {0}¦الصحيح: {0}¦Правильно: {0}
+424¦A wrong rule at the start spoils even a correct calculation.¦نظرية خاطئة في البداية تُفسد حتى حسابًا صحيحًا.¦Неверная теорема в начале портит даже правильный расчёт.
+425¦Two straight lines cross, and one angle is {0}. We are looking for the angle next to it, on the same straight line. Where is the mistake?¦مستقيمان يتقاطعان، وإحدى الزوايا هي {0}. نبحث عن الزاوية التي بجانبها، على الخطّ المستقيم نفسه. أين الخطأ؟¦Две прямые пересекаются, и один угол равен {0}. Ищем соседний угол на той же прямой. Где ошибка?
+426¦The angles are next to each other on a straight line¦تقع الزاويتان إحداهما بجانب الأخرى على خطّ مستقيم¦Углы расположены рядом на одной прямой
+427¦So these are vertical angles, and they are equal¦لذلك هما زاويتان متقابلتان بالرأس، وهما متساويتان¦Значит, это вертикальные углы, и они равны
+428¦The angle is {0}¦الزاوية هي {0}¦Угол равен {0}
+429¦Angles next to each other on a straight line add up to 180°, they are not vertical angles¦زاويتان إحداهما بجانب الأخرى على خطّ مستقيم هما متجاورتان، وليستا متقابلتين بالرأس¦Углы рядом на одной прямой — смежные, а не вертикальные
+430¦Vertical angles are opposite each other.¦الزاويتان المتقابلتان بالرأس تقعان إحداهما مقابل الأخرى.¦Вертикальные углы расположены друг напротив друга.
+431¦Complete the proof. In triangle ABC, angle A is {0} and angle B is {1}. D is on the extension of BC, beyond C. What is the size of angle ACD?¦أكملوا البرهان. في المثلّث ABC: الزاوية A هي {0}، والزاوية B هي {1}. تقع D على امتداد BC، بعد C. ما مقدار الزاوية ACD؟¦Дополните доказательство. В треугольнике ABC угол A равен {0}, угол B равен {1}. D лежит на продолжении BC за точкой C. Чему равен угол ACD?
+432¦Step 1: angle C in the triangle¦الخطوة 1: الزاوية C في المثلّث¦Шаг 1: угол C треугольника
+433¦because:¦لأنّ:¦потому что:
+434¦Step 2: angle ACD¦الخطوة 2: الزاوية ACD¦Шаг 2: угол ACD
+435¦ACD is outside the triangle, next to angle C.¦ACD تقع خارج المثلّث، مجاورة للزاوية C.¦ACD находится вне треугольника, он смежный с углом C.
+436¦First the third angle of the triangle, then the one next to it.¦أوّلًا الزاوية الثالثة في المثلّث، ثمّ المجاورة لها.¦Сначала третий угол треугольника, потом смежный с ним.
+437¦The angles of a triangle add up to 180°.¦مجموع زوايا المثلّث 180°.¦Сумма углов треугольника 180°.
+438¦C and ACD are next to each other on line BD.¦C و ACD متجاورتان على الخطّ BD.¦C и ACD — смежные углы на прямой BD.
+439¦An exterior angle equals the sum of the two angles far from it: {0}¦الزاوية الخارجية تساوي مجموع الزاويتين البعيدتين عنها: {0}¦Внешний угол равен сумме двух дальних от него углов: {0}
+440¦Mark {0}, {1}, {2} and connect them to make a triangle. AD is the height to side BC.¦عيّنوا {0}، {1}، {2} وصلوا بينها لتكوين مثلّث. AD هو الارتفاع على الضلع BC.¦Отметьте {0}, {1}, {2} и соедините их в треугольник. AD — высота к стороне BC.
+441¦Mark the points:¦عيّنوا النقاط:¦Отметьте точки:
+442¦By its angles, the triangle is:¦حسب الزوايا، المثلّث هو:¦По углам этот треугольник:
+443¦Length of BC¦طول BC¦Длина BC
+444¦Length of the height AD¦طول الارتفاع AD¦Длина высоты AD
+445¦Area of the triangle¦مساحة المثلّث¦Площадь треугольника
+446¦If the lengths are in cm, the area is measured in:¦إذا كانت الأطوال بالسنتيمتر، تُقاس المساحة بـ:¦Если длины в см, площадь измеряют в:
+447¦First x, then y. BC is the difference of the x-coordinates, and AD is the difference of the y-coordinates.¦أوّلًا x ثمّ y. BC هو الفرق بين إحداثيَّي x، و AD هو الفرق بين إحداثيَّي y.¦Сначала x, потом y. BC — это разность координат x, а AD — разность координат y.
+448¦Mark every point: first right or left, then up or down¦نعيّن كلّ نقطة: أوّلًا إلى اليمين أو إلى اليسار، ثمّ إلى أعلى أو إلى أسفل¦Отмечаем каждую точку: сначала вправо или влево, потом вверх или вниз
+449¦x before y.¦x قبل y.¦x раньше y.
+450¦The largest angle is the one at vertex A, and it is {0}. So the triangle is {1}¦الزاوية الكبرى هي التي عند الرأس A، وهي {0}. لذلك المثلّث {1}¦Самый большой угол — при вершине A, он {0}. Поэтому треугольник {1}
+451¦smaller than 90°¦أصغر من 90°¦меньше 90°
+452¦exactly 90°¦بالضبط 90°¦ровно 90°
+453¦larger than 90°¦أكبر من 90°¦больше 90°
+454¦The type of a triangle is decided by the largest angle. You can check it with the corner of a sheet of paper.¦يتحدّد نوع المثلّث حسب الزاوية الكبرى. يمكن الفحص بزاوية ورقة.¦Вид треугольника определяется по самому большому углу. Можно проверить уголком листа бумаги.
+455¦A length is the larger minus the smaller.¦الطول هو الكبير ناقص الصغير.¦Длина — это большее минус меньшее.
+456¦{0} cm²¦{0} سم²¦{0} см²
+457¦Side times height, divided by 2, in square units.¦الضلع ضرب الارتفاع، مقسومًا على 2، بوحدات مربّعة.¦Сторону умножить на высоту и разделить на 2, в квадратных единицах.
+458¦ABCD is a rectangle with sides parallel to the axes. Given: {0}, {1}. A is above D, and C is below B. Find A and C, and calculate the area in cm².¦ABCD مستطيل أضلاعه موازية للمحورين. معطى: {0}، {1}. A فوق D، و C تحت B. جدوا A و C، واحسبوا المساحة بـ سم².¦ABCD — прямоугольник, стороны которого параллельны осям. Дано: {0}, {1}. A находится над D, а C — под B. Найдите A и C и вычислите площадь в см².
+459¦That is the perimeter.¦هذا هو المحيط.¦Это периметр.
+460¦A is above D: the same x. A is at the height of B: the same y.¦A فوق D: x نفسه. A على ارتفاع B: y نفسه.¦A над D: тот же x. A на высоте B: тот же y.
+461¦On a vertical side x is the same, and on a horizontal side y is the same.¦على ضلع عمودي x متساوٍ، وعلى ضلع أفقي y متساوٍ.¦На вертикальной стороне одинаковый x, на горизонтальной — одинаковый y.
+462¦Lengths of the sides: {0} , {1}¦أطوال الأضلاع: {0} ، {1}¦Длины сторон: {0} , {1}
+463¦Signed numbers¦الأعداد الموجّهة¦Числа со знаком
+464¦Order of operations¦ترتيب العمليات الحسابية¦Порядок действий
+465¦Missing terms¦إكمال مضافات¦Недостающие слагаемые
+466¦Middle on the number line¦الوسط على مستقيم الأعداد¦Середина на числовой прямой
+467¦Triangle on the coordinate plane¦مثلّث في هيئة المحاور¦Треугольник в системе координат
+468¦Rectangle on the coordinate plane¦مستطيل في هيئة المحاور¦Прямоугольник в системе координат
+469¦Area of a triangle¦مساحة المثلّث¦Площадь треугольника
+470¦Angles in a triangle¦الزوايا في المثلّث¦Углы в треугольнике
+471¦Angle bisector¦منصّف الزاوية¦Биссектриса угла
+472¦Angles and reasons¦زوايا وتعليل¦Углы и обоснования
+473¦Multiplication comes before addition and subtraction. Do not solve from left to right.¦الضرب قبل الجمع والطرح. لا نحلّ من اليسار إلى اليمين.¦Умножение — раньше сложения и вычитания. Не считаем слева направо.
+474¦Check the sign.¦افحصوا الإشارة.¦Проверьте знак.
+475¦Find the multiplication and solve it first.¦جدوا الضرب وحلّوه أوّلًا.¦Найдите умножение и выполните его первым.
+476¦Multiplication and division come before addition and subtraction.¦الضرب والقسمة قبل الجمع والطرح.¦Умножение и деление идут раньше сложения и вычитания.
+477¦Copy the rest without changing signs.¦ننسخ الباقي بدون تغيير الإشارات.¦Остальное переписываем, не меняя знаков.
+478¦{0}, then {1}. Answer: {2}¦{0}، ثمّ {1}. الجواب: {2}¦{0}, затем {1}. Ответ: {2}
+479¦When only addition and subtraction are left, work from left to right.¦عندما يبقى جمع وطرح فقط نعمل من اليسار إلى اليمين.¦Когда остались только сложение и вычитание, считаем слева направо.
