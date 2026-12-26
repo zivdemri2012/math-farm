@@ -48,6 +48,8 @@ try {
   t('recovery code is shown', /^[A-Z2-9]{4}-[A-Z2-9]{4}-[A-Z2-9]{4}$/.test(rec), rec); await p.reload(); await p.waitForTimeout(500); t('recovery code is shown once', await p.isHidden('#rec'));
   const n1 = F.captures; await st(A, '/api/paid?token=ORDER2'); t('same order is not charged twice', F.captures === n1);
 
+  // an update must reach people who were here before it
+  for (const u of ['/site.js?v=3', '/app/packs/horse.js']) { const r1 = await st(A, u), e = r1.headers().etag, r2 = await A.request.get(O + u, { headers: { 'if-none-match': e || 'x' } }); t('files are checked for a newer version ' + u, /no-cache/.test(r1.headers()['cache-control']) && !!e && r2.status() === 304, [r1.headers(), r2.status()]); }
   // the lesson
   const csp = []; p.on('console', m => /Content Security|Refused/.test(m.text()) && csp.push(m.text()));
   await p.goto(O + '/app/'); await p.waitForSelector('#app *'); await p.waitForTimeout(1200); await shot(p, 'lesson');

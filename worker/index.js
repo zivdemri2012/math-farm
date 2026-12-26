@@ -17,8 +17,9 @@ const cookies = r => Object.fromEntries((r.headers.get('cookie') || '').split(/;
 const cleanName = s => String(s || '').normalize('NFC').trim().toLowerCase();
 const NAME = /^[a-z0-9א-ת\u0621-\u064aа-яё][a-z0-9א-ת\u0621-\u064aа-яё._-]{2,19}$/, KEY = /^[A-Za-z0-9_-]{43}$/;
 
-async function asset(env, url, path, cache) {
-  const r = await env.ASSETS.fetch(new Request(url.origin + path)), h = new Headers(r.headers);
+// browsers keep a copy but always ask whether it changed, so a page never runs with files of an older version
+async function asset(env, url, path, cache, req) {
+  const tag = req.headers.get('if-none-match'), r = await env.ASSETS.fetch(new Request(url.origin + path, { headers: tag ? { 'if-none-match': tag } : {} })), h = new Headers(r.headers);
   for (const k in SAFE) h.set(k, SAFE[k]);
   h.set('cache-control', cache); return new Response(r.body, { status: r.status, headers: h });
 }
@@ -27,8 +28,8 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url), path = url.pathname, get = req.method === 'GET' || req.method === 'HEAD';
     try {
-      if (get && PAGES.has(path)) return await asset(env, url, path, 'no-cache');
-      if (get && FILES.test(path)) return await asset(env, url, path, 'public, max-age=3600');
+      if (get && PAGES.has(path)) return await asset(env, url, path, 'no-cache', req);
+      if (get && FILES.test(path)) return await asset(env, url, path, /^\/site\./.test(path) ? 'no-cache' : 'public, max-age=3600', req);
       if (path === '/app') return go('/app/');
       if (path.startsWith('/app/') || path.startsWith('/api/')) return await inside(req, env, url, path, get);
       return new Response('לא נמצא', { status: 404, headers: { ...SAFE, 'content-type': 'text/plain; charset=utf-8' } });
@@ -50,7 +51,7 @@ async function inside(req, env, url, path, get) {
     if (!me.paid) return path === '/app/' ? go('/pay') : json({ error: 'pay' }, 402);
     if (path === '/app/me.js') return new Response('window.ACCT=' + JSON.stringify({ id: me.id, user: me.name || '', st: JSON.parse(await store.load(me.id) || 'null') }).replace(/[<\u2028\u2029]/g, c => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0')), { headers: { ...SAFE, 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'private, no-store' } });
     if (!LESSON.test(path)) return json({ error: 'none' }, 404);
-    return asset(env, url, path, path === '/app/' ? 'private, no-store' : 'private, max-age=86400');
+    return asset(env, url, path, path === '/app/' ? 'private, no-store' : 'private, no-cache', req);
   }
 
   // ---- places the browser comes back to from PayPal, Google and Microsoft ----
