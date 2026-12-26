@@ -1,1 +1,16 @@
-{"name":"math-farm","private":true,"type":"module","scripts":{"build":"node lesson/build.mjs","dev":"wrangler dev","test":"node test/run.mjs","deploy":"wrangler deploy"},"devDependencies":{"axe-core":"^4.14.1","wrangler":"4.177.0"}}
+{
+  "name": "math-farm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node lesson/build.mjs",
+    "dev": "wrangler dev",
+    "test": "node test/run.mjs",
+    "test:access": "node test/accessibility.cjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "wrangler": "4.177.0"
+  }
+}
